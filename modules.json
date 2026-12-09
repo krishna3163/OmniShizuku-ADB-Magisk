@@ -1,19 +1,99 @@
 [
   {
+    "id": "cms3down40015ob0k2hgodet6",
+    "name": "Frosty",
+    "slug": "frosty",
+    "author": "@Shakil_WebDev",
+    "version": "4.6",
+    "installs": "401",
+    "downloadCount": 401,
+    "size": "841.41 KB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/frosty.webp",
+    "url": "https://www.magiskmodule.com/frosty",
+    "updatedAt": "2026-12-07T20:56:48.072Z"
+  },
+  {
+    "id": "cmshrcxyf000c2anht74uagzm",
+    "name": "Android Tweaker",
+    "slug": "androidtweaker",
+    "author": "@Shakil_WebDev",
+    "version": "3.4.3",
+    "installs": "288",
+    "downloadCount": 288,
+    "size": "3.98 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "Android Tweaker is a root-level performance module designed for Magisk, KernelSU, and APatch. It improves system responsiveness and overall device speed by applying automated background tweaks. The module executes silently 30 seconds after ",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/androidtweaker.webp",
+    "url": "https://www.magiskmodule.com/androidtweaker",
+    "updatedAt": "2026-12-09T16:09:04.138Z"
+  },
+  {
+    "id": "cmsdaeng7000cdub60k3nemq4",
+    "name": "Dex2OAT Optimizer",
+    "slug": "dex2oat-optimizer",
+    "author": "@illumi",
+    "version": "7.0",
+    "installs": "449",
+    "downloadCount": 449,
+    "size": "0.95 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785765055511-Dex2OAT_Optimizer.webp",
+    "url": "https://www.magiskmodule.com/dex2oat-optimizer",
+    "updatedAt": "2026-12-09T16:11:45.233Z"
+  },
+  {
+    "id": "cmx808t9c000vza8wd919buh7",
+    "name": "Comatoze",
+    "slug": "comatoze",
+    "author": "@IBNUL_X6882",
+    "version": "2.9",
+    "installs": "247",
+    "downloadCount": 247,
+    "size": "0.39 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "Comatoze is an all-in-one Magisk and KernelSU module developed by @IBNUL_X6882 that combines kernel tweaks, GPU overclocking, frame pacing, and memory tuning. It deploys these performance and gaming adjustments systemlessly without permanen",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796329567774-Comatoze.webp",
+    "url": "https://www.magiskmodule.com/comatoze",
+    "updatedAt": "2026-12-09T16:14:21.066Z"
+  },
+  {
+    "id": "cmuaqhrsp000ei3nr3dlt45qv",
+    "name": "TouchGuard",
+    "slug": "touchguard",
+    "author": "@shivrajtode",
+    "version": "3.14.2",
+    "installs": "716",
+    "downloadCount": 716,
+    "size": "0.37 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1789964241144-4525.webp",
+    "url": "https://www.magiskmodule.com/touchguard",
+    "updatedAt": "2026-12-09T15:48:08.079Z"
+  },
+  {
     "id": "cms1ektnv0016qlv5jm9ke0wk",
     "name": "DeepDoze Enforcer",
     "slug": "deepdoze-enforcer",
     "author": "@Shakil_WebDev",
     "version": "3.5.3",
-    "installs": "349",
-    "downloadCount": 349,
+    "installs": "383",
+    "downloadCount": 383,
     "size": "682.71 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "DeepDoze Enforcer is a root-level battery saving module that forces Android devices into aggressive Doze mode. Triggered by the lock state rather than the screen, it throttles CPU usage and strictly manages background apps to significantly ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/deepdoze-enforcer.webp",
     "url": "https://www.magiskmodule.com/deepdoze-enforcer",
-    "updatedAt": "2026-12-08T03:31:04.586Z"
+    "updatedAt": "2026-12-09T15:19:10.010Z"
   },
   {
     "id": "cmw6nqwpt002ixgs663yqu3rr",
@@ -21,31 +101,15 @@
     "slug": "hypercool",
     "author": "@Shakil_WebDev",
     "version": "2.5.8",
-    "installs": "2.6k",
-    "downloadCount": 2631,
+    "installs": "2.7k",
+    "downloadCount": 2673,
     "size": "869.69 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/hypercool-icon-1794071799691.webp",
     "url": "https://www.magiskmodule.com/hypercool",
-    "updatedAt": "2026-12-08T14:32:40.418Z"
-  },
-  {
-    "id": "cmuaqhrsp000ei3nr3dlt45qv",
-    "name": "TouchGuard",
-    "slug": "touchguard",
-    "author": "@shivrajtode",
-    "version": "v3.14",
-    "installs": "672",
-    "downloadCount": 672,
-    "size": "0.09 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1789964241144-4525.webp",
-    "url": "https://www.magiskmodule.com/touchguard",
-    "updatedAt": "2026-12-08T14:23:03.491Z"
+    "updatedAt": "2026-12-09T16:18:17.771Z"
   },
   {
     "id": "cmtlewzci001347j78ga5hve1",
@@ -54,14 +118,14 @@
     "author": "@Shakil_WebDev",
     "version": "1.1.4",
     "installs": "2.3k",
-    "downloadCount": 2251,
+    "downloadCount": 2296,
     "size": "3.21 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "RedMagic FanExtreme is a comprehensive root-level performance module designed specifically for RedMagic smartphones and tablets. It provides hardware-level control over cooling fans, thermal throttling, and charging behavior through a syste",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/redmagic-fanextreme.webp?v=1788489555264",
     "url": "https://www.magiskmodule.com/redmagic-fanextreme",
-    "updatedAt": "2026-12-08T14:22:20.786Z"
+    "updatedAt": "2026-12-09T15:48:37.304Z"
   },
   {
     "id": "cmu68jy2g004oh6vai8ca3v77",
@@ -69,15 +133,15 @@
     "slug": "pixelxpert-next",
     "author": "@Shakil_WebDev",
     "version": "6.1.7",
-    "installs": "483",
-    "downloadCount": 483,
+    "installs": "495",
+    "downloadCount": 495,
     "size": "2.60 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Pixel Xpert Next is a hybrid Magisk and Xposed framework tool designed to customize Google Pixel stock firmware. It enables advanced AOSP and SystemUI adjustments systemlessly, giving rooted users deep control over their device interface. T",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/pixelxpert-next-icon-1793079684208.webp",
     "url": "https://www.magiskmodule.com/pixelxpert-next",
-    "updatedAt": "2026-12-08T13:08:12.123Z"
+    "updatedAt": "2026-12-09T13:28:06.096Z"
   },
   {
     "id": "cmxagbygy0026tanhkw6bsy00",
@@ -85,15 +149,15 @@
     "slug": "hexa-disabled-universal",
     "author": "@samuelvalen262ai",
     "version": "3.2.3",
-    "installs": "202",
-    "downloadCount": 202,
+    "installs": "248",
+    "downloadCount": 248,
     "size": "0.98 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "HEXA DISABLED UNIVERSAL – Advanced Android Logging & Diagnostic Control HEXA is an advanced Android system module designed to manage unnecessary system logging, diagnostic services, and background diagnostic activities. Featuring vendor-awa",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796477520704-Screenshot_20261205_213050_One_UI_Home.webp",
     "url": "https://www.magiskmodule.com/hexa-disabled-universal",
-    "updatedAt": "2026-12-08T13:45:56.157Z"
+    "updatedAt": "2026-12-09T15:39:04.586Z"
   },
   {
     "id": "cmsxgm0rf0008hq26f6uvzhf7",
@@ -101,15 +165,15 @@
     "slug": "nyazygisk",
     "author": "@Shakil_WebDev",
     "version": "2.7",
-    "installs": "396",
-    "downloadCount": 396,
+    "installs": "409",
+    "downloadCount": 409,
     "size": "1.94 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/nyazygisk.webp",
     "url": "https://www.magiskmodule.com/nyazygisk",
-    "updatedAt": "2026-12-08T14:40:35.195Z"
+    "updatedAt": "2026-12-09T16:24:49.374Z"
   },
   {
     "id": "cmsjbaneb001k13pnye75ho8s",
@@ -117,31 +181,15 @@
     "slug": "sentryradio",
     "author": "@Shakil_WebDev",
     "version": "1.0.0",
-    "installs": "104",
-    "downloadCount": 104,
+    "installs": "108",
+    "downloadCount": 108,
     "size": "4.23 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/sentry-radio.webp",
     "url": "https://www.magiskmodule.com/sentryradio",
-    "updatedAt": "2026-12-08T13:11:23.382Z"
-  },
-  {
-    "id": "cmt2kaf2w00042oog9s8kp7n3",
-    "name": "FIRERPA",
-    "slug": "lamda",
-    "author": "@Shakil_WebDev",
-    "version": "10.15",
-    "installs": "173",
-    "downloadCount": 173,
-    "size": "281.54 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/lamda.webp?v=1787293309662",
-    "url": "https://www.magiskmodule.com/lamda",
-    "updatedAt": "2026-12-07T18:12:10.984Z"
+    "updatedAt": "2026-12-09T13:30:05.162Z"
   },
   {
     "id": "cmxasznqy002xza8wqdpy4pkb",
@@ -149,15 +197,15 @@
     "slug": "phone-exorcist",
     "author": "@moolockax",
     "version": "1.0",
-    "installs": "143",
-    "downloadCount": 143,
+    "installs": "145",
+    "downloadCount": 145,
     "size": "753.45 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "Phone Exorcist is a systemless Android toolkit featuring 1,311 verified kernel tweaks organized across 8 categories. Users selectively fix battery drain, post-update lag, Wi-Fi drops, and app glitches while keeping full backup and restore s",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796498781944-pe_master.webp",
     "url": "https://www.magiskmodule.com/phone-exorcist",
-    "updatedAt": "2026-12-08T14:04:52.637Z"
+    "updatedAt": "2026-12-08T18:45:11.867Z"
   },
   {
     "id": "cmxabxpcf0024tanhjpnhbvxk",
@@ -165,15 +213,15 @@
     "slug": "lag-free-app-root",
     "author": "@jaoydbacor",
     "version": "1.0",
-    "installs": "257",
-    "downloadCount": 257,
+    "installs": "270",
+    "downloadCount": 270,
     "size": "0.05 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "This app performance optimize and more expensive and responsive features easy to use I create this app because some people say my phone is lag so I decide to create best app for you enjoy everyone✨. Features: -performance mode -cpu&gpu gove",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796470137230-Screenshot_20261123-042517.webp",
     "url": "https://www.magiskmodule.com/lag-free-app-root",
-    "updatedAt": "2026-12-08T14:33:06.728Z"
+    "updatedAt": "2026-12-08T19:22:09.742Z"
   },
   {
     "id": "cmsj6sp60000j13pnv9zl7ry5",
@@ -197,15 +245,15 @@
     "slug": "astralopt",
     "author": "@Shakil_WebDev",
     "version": "4.0.1",
-    "installs": "319",
-    "downloadCount": 319,
+    "installs": "320",
+    "downloadCount": 320,
     "size": "347.00 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AstralOpt is a systemless root module designed for Android game thread scheduling on aarch64 devices. It automatically detects titles assigned to the Android Game Category and routes heavy workloads to the CPU Prime Core without altering sy",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/astraloptimization-icon-1792259099010.webp",
     "url": "https://www.magiskmodule.com/astralopt",
-    "updatedAt": "2026-12-08T00:46:36.037Z"
+    "updatedAt": "2026-12-08T14:52:54.884Z"
   },
   {
     "id": "cmsqbyhp2000ffwswagakp74i",
@@ -213,15 +261,15 @@
     "slug": "skiavk",
     "author": "@Shakil_WebDev",
     "version": "4.0.0",
-    "installs": "844",
-    "downloadCount": 844,
+    "installs": "846",
+    "downloadCount": 846,
     "size": "64.01 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "SkiaVK is a root module for Android that replaces the default OpenGL HWUI renderer with Vulkan. Forcing this hardware-level rendering improves GPU utilization, lowers animation latency, and delivers a noticeably faster user interface on com",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/skiavk.webp",
     "url": "https://www.magiskmodule.com/skiavk",
-    "updatedAt": "2026-12-08T14:24:58.795Z"
+    "updatedAt": "2026-12-08T19:21:53.987Z"
   },
   {
     "id": "cmsvd5f5y000w58c8twkf83bz",
@@ -229,15 +277,15 @@
     "slug": "mesa-turnip-builder",
     "author": "@Shakil_WebDev",
     "version": "04_dec_2026-gcc",
-    "installs": "350",
-    "downloadCount": 350,
+    "installs": "352",
+    "downloadCount": 352,
     "size": "2.52 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/mesa-turnip-builder.webp",
     "url": "https://www.magiskmodule.com/mesa-turnip-builder",
-    "updatedAt": "2026-12-08T01:13:51.026Z"
+    "updatedAt": "2026-12-08T18:59:33.591Z"
   },
   {
     "id": "cmu6bz4qh0061h6vaq55hd3l2",
@@ -245,15 +293,15 @@
     "slug": "nomount-suite",
     "author": "@Shakil_WebDev",
     "version": "1.3.220",
-    "installs": "488",
-    "downloadCount": 488,
+    "installs": "491",
+    "downloadCount": 491,
     "size": "963.43 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/nomount-suite-icon-1790184059099.webp",
     "url": "https://www.magiskmodule.com/nomount-suite",
-    "updatedAt": "2026-12-08T10:07:58.349Z"
+    "updatedAt": "2026-12-08T18:00:47.984Z"
   },
   {
     "id": "cmq4ybxms001xth8k5iwpm9dd",
@@ -262,30 +310,14 @@
     "author": "@srmatdroid",
     "version": "8.0.0",
     "installs": "3.5k",
-    "downloadCount": 3497,
+    "downloadCount": 3506,
     "size": "0.30 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "HyperPerf+ is a universal kernel and system configurator module designed for HyperOS, MIUI, and compatible AOSP devices running on Snapdragon or MediaTek chips. It utilizes a strict opt-in configuration approach, ensuring no system values o",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1780907479290-6523.webp",
     "url": "https://www.magiskmodule.com/hyperperf",
-    "updatedAt": "2026-12-08T14:24:49.997Z"
-  },
-  {
-    "id": "cmx808t9c000vza8wd919buh7",
-    "name": "Comatoze",
-    "slug": "comatoze",
-    "author": "@IBNUL_X6882",
-    "version": "2.100",
-    "installs": "152",
-    "downloadCount": 152,
-    "size": "553.46 KB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "Comatoze is an all-in-one Magisk and KernelSU module developed by @IBNUL_X6882 that combines kernel tweaks, GPU overclocking, frame pacing, and memory tuning. It deploys these performance and gaming adjustments systemlessly without permanen",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796329567774-Comatoze.webp",
-    "url": "https://www.magiskmodule.com/comatoze",
-    "updatedAt": "2026-12-08T13:36:59.975Z"
+    "updatedAt": "2026-12-08T19:08:10.245Z"
   },
   {
     "id": "cmx75xw6w000itanhm1ufw9tb",
@@ -293,15 +325,15 @@
     "slug": "gaming-focus-mode",
     "author": "@jaoydbacor",
     "version": "1.0",
-    "installs": "165",
-    "downloadCount": 165,
+    "installs": "171",
+    "downloadCount": 171,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "An automated gaming and system optimization module for rooted Android devices created by jaloydbacor. When a game launches, it automatically activates performance tuning, disables system animations, and clears unnecessary background process",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796278669879-Screenshot_20261123-042623.webp",
     "url": "https://www.magiskmodule.com/gaming-focus-mode",
-    "updatedAt": "2026-12-08T12:14:40.143Z"
+    "updatedAt": "2026-12-08T19:01:36.208Z"
   },
   {
     "id": "cmsxfo5zc0005yb79pfzcw261",
@@ -310,30 +342,14 @@
     "author": "@Shakil_WebDev",
     "version": "1.9.6",
     "installs": "1.0k",
-    "downloadCount": 1025,
+    "downloadCount": 1028,
     "size": "3.31 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/magicnet.webp",
     "url": "https://www.magiskmodule.com/magicnet",
-    "updatedAt": "2026-12-08T07:33:54.819Z"
-  },
-  {
-    "id": "cmshrcxyf000c2anht74uagzm",
-    "name": "Android Tweaker",
-    "slug": "androidtweaker",
-    "author": "@Shakil_WebDev",
-    "version": "3.2.0",
-    "installs": "235",
-    "downloadCount": 235,
-    "size": "3.89 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "Android Tweaker is a root-level performance module designed for Magisk, KernelSU, and APatch. It improves system responsiveness and overall device speed by applying automated background tweaks. The module executes silently 30 seconds after ",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/androidtweaker.webp",
-    "url": "https://www.magiskmodule.com/androidtweaker",
-    "updatedAt": "2026-12-08T10:15:15.385Z"
+    "updatedAt": "2026-12-08T18:18:22.317Z"
   },
   {
     "id": "cmtplyfh9000fbffd0bl3m5ae",
@@ -346,7 +362,7 @@
     "size": "23.12 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "aShell You is a Material Design 3 Android utility application designed for executing ADB, root, and shell commands. It operates locally via Shizuku or root access, and can control external Android devices utilizing OTG connections or wirele",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/ashellyou-icon-1788711066758.webp",
     "url": "https://www.magiskmodule.com/ashellyou",
     "updatedAt": "2026-12-08T05:47:31.995Z"
@@ -357,15 +373,15 @@
     "slug": "perf-daemon",
     "author": "@jonel123",
     "version": "2.1.18",
-    "installs": "538",
-    "downloadCount": 538,
+    "installs": "540",
+    "downloadCount": 540,
     "size": "0.42 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Performance Daemon is a root-friendly Android module that locks CPU and GPU max frequencies while applying touch boost and scheduler tuning. It runs systemlessly across major chipsets, relaxing software throttling while keeping hardware eme",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795622883343-0bb56df7-e199-4994-9b32-bbf5b8d12089-1_all_152.webp",
     "url": "https://www.magiskmodule.com/perf-daemon",
-    "updatedAt": "2026-12-08T14:31:58.810Z"
+    "updatedAt": "2026-12-08T18:14:04.788Z"
   },
   {
     "id": "cmsx5xpb2000111gkbjfx0npt",
@@ -374,14 +390,14 @@
     "author": "@TosikV02",
     "version": "9.00",
     "installs": "1.8k",
-    "downloadCount": 1767,
+    "downloadCount": 1769,
     "size": "1.37 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "UltraOpt Reborn UltraOpt Reborn reduces idle battery drain and background load on Android 10 to 17 (64-bit ARM). All controls are managed through a single WebUI available in English and Russian. Battery Screen-off hibernation: A native daem",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1786966869845-5445.webp",
     "url": "https://www.magiskmodule.com/ultra-optimization-reborn",
-    "updatedAt": "2026-12-08T13:21:27.768Z"
+    "updatedAt": "2026-12-08T17:57:09.633Z"
   },
   {
     "id": "cmtlez9d9001547j7snlf9sh7",
@@ -406,14 +422,14 @@
     "author": "@Shakil_WebDev",
     "version": "12.10.0",
     "installs": "4.8k",
-    "downloadCount": 4779,
+    "downloadCount": 4787,
     "size": "25.29 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "PingPimp is a rooted Android networking module that controls lag by applying kernel-level routing and merging Wi-Fi with mobile data. Running systemlessly through root managers, it delivers safe, reversible tweaks on the fly without constan",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/pingpimp-icon-1796143108246.webp",
     "url": "https://www.magiskmodule.com/pingpimp",
-    "updatedAt": "2026-12-08T14:03:18.446Z"
+    "updatedAt": "2026-12-08T18:51:11.428Z"
   },
   {
     "id": "cmx4o5m3e001112twyd093q9p",
@@ -421,15 +437,15 @@
     "slug": "chedps-controller",
     "author": "@Chedps",
     "version": "3.0.0",
-    "installs": "271",
-    "downloadCount": 271,
+    "installs": "272",
+    "downloadCount": 272,
     "size": "0.03 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Chedps Controller v3.0.0 (Universal Edition) Chedps Controller v3.0.0 (Universal Edition) is a universal Android hardware, thermal, and performance management module developed by chedps. It automatically detects your device's CPU clusters a",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796127864601-1000001339.webp",
     "url": "https://www.magiskmodule.com/chedps-controller",
-    "updatedAt": "2026-12-08T10:53:06.847Z"
+    "updatedAt": "2026-12-08T18:15:59.295Z"
   },
   {
     "id": "cmsbka1gj0008ii3elvv0g9vg",
@@ -453,15 +469,15 @@
     "slug": "apatch",
     "author": "@Shakil_WebDev",
     "version": "11289",
-    "installs": "430",
-    "downloadCount": 430,
+    "installs": "431",
+    "downloadCount": 431,
     "size": "6.16 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "APatch is an open-source Android rooting solution that operates at the Linux kernel level via KernelPatch. It delivers kernel-space root permissions and modular customization while preserving system integrity through dynamic overlay structu",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/apatch-logo.webp",
     "url": "https://www.magiskmodule.com/apatch",
-    "updatedAt": "2026-12-08T13:12:20.563Z"
+    "updatedAt": "2026-12-08T19:05:34.381Z"
   },
   {
     "id": "cmx1z17x40010o2td1h4k144z",
@@ -469,15 +485,15 @@
     "slug": "chedps-gaming-optimizer",
     "author": "@Chedps",
     "version": "0.0.1",
-    "installs": "546",
-    "downloadCount": 546,
+    "installs": "550",
+    "downloadCount": 550,
     "size": "4.22 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "CheDPS Universal Gaming Optimizer v0.0.1 CheDPS Universal Gaming Optimizer is a lightweight Magisk module designed specifically for low-end Android devices. It combines preconfigured game profiles with system-level performance, memory, and ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795964736855-4581.webp",
     "url": "https://www.magiskmodule.com/chedps-gaming-optimizer",
-    "updatedAt": "2026-12-08T13:36:37.510Z"
+    "updatedAt": "2026-12-08T18:18:09.345Z"
   },
   {
     "id": "cmx20had3000qobgh6no3ocoo",
@@ -485,15 +501,15 @@
     "slug": "skia-gl-opt",
     "author": "@zhoufan",
     "version": "6.7",
-    "installs": "312",
-    "downloadCount": 312,
+    "installs": "313",
+    "downloadCount": 313,
     "size": "216.17 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Skia GL Optimization An optimization module that tunes the Android Skia graphics rendering pipeline using OpenGL-based rendering to improve graphical responsiveness and rendering efficiency. It is designed to provide smoother UI transitions",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795967166134-634.webp",
     "url": "https://www.magiskmodule.com/skia-gl-opt",
-    "updatedAt": "2026-12-08T11:37:02.320Z"
+    "updatedAt": "2026-12-08T18:51:47.588Z"
   },
   {
     "id": "cmt0bf4fw000ycm7yy9qqs714",
@@ -533,15 +549,15 @@
     "slug": "mtk-dimensity",
     "author": "@jonel123",
     "version": "1.4.4",
-    "installs": "402",
-    "downloadCount": 402,
+    "installs": "405",
+    "downloadCount": 405,
     "size": "0.50 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795440756094-15471.webp",
     "url": "https://www.magiskmodule.com/mtk-dimensity",
-    "updatedAt": "2026-12-08T13:09:48.883Z"
+    "updatedAt": "2026-12-08T19:07:59.157Z"
   },
   {
     "id": "cmx0eds2n000m9ix3v8tjct4b",
@@ -549,31 +565,15 @@
     "slug": "mlbb-opt",
     "author": "@zhoufan",
     "version": "6.7",
-    "installs": "564",
-    "downloadCount": 564,
+    "installs": "570",
+    "downloadCount": 570,
     "size": "59.34 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Ultra Gaming Enhancement - Mobile Legends: Bang Bang A system optimization module designed to improve gaming performance, graphics rendering, and overall stability in Mobile Legends: Bang Bang. It optimizes GPU performance, OpenGL ES compat",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795869584734-634.webp",
     "url": "https://www.magiskmodule.com/mlbb-opt",
-    "updatedAt": "2026-12-08T14:15:56.077Z"
-  },
-  {
-    "id": "cmrrz3rej002q8oql83gr04ou",
-    "name": "NetProxy",
-    "slug": "netproxy-magisk",
-    "author": "@Shakil_WebDev",
-    "version": "8.7.4",
-    "installs": "493",
-    "downloadCount": 493,
-    "size": "26.78 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/netproxy-magisk.webp",
-    "url": "https://www.magiskmodule.com/netproxy-magisk",
-    "updatedAt": "2026-12-07T15:23:12.407Z"
+    "updatedAt": "2026-12-08T18:59:23.923Z"
   },
   {
     "id": "cms8nqegf004ktyy7km73vq86",
@@ -582,14 +582,14 @@
     "author": "@Vinzz",
     "version": "1.2.7",
     "installs": "1.8k",
-    "downloadCount": 1779,
+    "downloadCount": 1781,
     "size": "286.18 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "VinNet is a lightweight network tweaking module for rooted Android devices. It actively reduces Wi-Fi and mobile data sleep cycles to improve connection stability and lower latency. The script applies comprehensive framework, vendor, and ke",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/vinnet.webp",
     "url": "https://www.magiskmodule.com/vinnet-2",
-    "updatedAt": "2026-12-08T12:34:32.957Z"
+    "updatedAt": "2026-12-08T18:21:27.218Z"
   },
   {
     "id": "cmwwjny1t002a6wm5ahy0xo4o",
@@ -597,15 +597,15 @@
     "slug": "hyperion-cpu-boost",
     "author": "@zhoufan",
     "version": "6.7",
-    "installs": "698",
-    "downloadCount": 698,
+    "installs": "703",
+    "downloadCount": 703,
     "size": "55.29 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Hyperion CPU Boost Hyperion CPU Boost is an advanced CPU optimization engine designed to enhance processor responsiveness, improve gaming performance, and maintain stable processing under heavy workloads. It optimizes CPU scheduling, worklo",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795636592416-634.webp",
     "url": "https://www.magiskmodule.com/hyperion-cpu-boost",
-    "updatedAt": "2026-12-08T14:24:39.562Z"
+    "updatedAt": "2026-12-08T18:52:08.289Z"
   },
   {
     "id": "cmwp4yewu000oi3su2d2bsbc4",
@@ -613,15 +613,15 @@
     "slug": "cfae-system-framework",
     "author": "@mystivaracreator",
     "version": "6.1.0",
-    "installs": "289",
-    "downloadCount": 289,
+    "installs": "290",
+    "downloadCount": 290,
     "size": "0.81 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "CFAE System Optimization Framework v6.1.0-R (Rebuild) A system companion module that intelligently manages your device according to usage. Rather than functioning as a peak performance module, its daemon adapts and learns device performance",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795188623354-1839.webp",
     "url": "https://www.magiskmodule.com/cfae-system-framework",
-    "updatedAt": "2026-12-07T20:39:45.363Z"
+    "updatedAt": "2026-12-08T15:16:34.987Z"
   },
   {
     "id": "cmww4pku7001m6wm59im9hkmh",
@@ -661,15 +661,15 @@
     "slug": "py2droid",
     "author": "@Shakil_WebDev",
     "version": "0.3.8",
-    "installs": "148",
-    "downloadCount": 148,
+    "installs": "149",
+    "downloadCount": 149,
     "size": "17.08 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/py2droid.webp",
     "url": "https://www.magiskmodule.com/py2droid",
-    "updatedAt": "2026-11-30T11:40:03.124Z"
+    "updatedAt": "2026-12-08T18:28:06.046Z"
   },
   {
     "id": "cmwvqquye00186wm5zxfo75gu",
@@ -677,15 +677,15 @@
     "slug": "anti-bootloop",
     "author": "@jonel123",
     "version": "1.1.2",
-    "installs": "442",
-    "downloadCount": 442,
+    "installs": "443",
+    "downloadCount": 443,
     "size": "0.03 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Anti-Bootloop Protector v1.0 - Professional Edition An automatic safety net against bootloops for Magisk and KernelSU. It provides dual rescue methods without requiring custom recovery or device formatting. Features Manual Rescue: Hold Volu",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795588019509-15415.webp",
     "url": "https://www.magiskmodule.com/anti-bootloop",
-    "updatedAt": "2026-12-08T13:32:44.383Z"
+    "updatedAt": "2026-12-08T19:07:22.923Z"
   },
   {
     "id": "cmwrl3vdo001290v410yf6lqt",
@@ -757,15 +757,15 @@
     "slug": "remove-limit",
     "author": "@zhoufan",
     "version": "1.0.4",
-    "installs": "413",
-    "downloadCount": 413,
+    "installs": "415",
+    "downloadCount": 415,
     "size": "55.52 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Remove LIMIT - FPS Stability Optimization Removes the default 60Hz refresh-rate limitation when screen recording or using floating windows. It allows the display to maintain up to 120Hz (if supported by the device) to provide smoother gamep",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795377816977-634.webp",
     "url": "https://www.magiskmodule.com/remove-limit",
-    "updatedAt": "2026-12-08T14:21:00.516Z"
+    "updatedAt": "2026-12-08T16:10:15.732Z"
   },
   {
     "id": "cmwru0ezf001690v4mzt5rotf",
@@ -773,15 +773,15 @@
     "slug": "codm-opt",
     "author": "@zhoufan",
     "version": "1.0.4",
-    "installs": "151",
-    "downloadCount": 151,
+    "installs": "156",
+    "downloadCount": 156,
     "size": "263.40 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "CODM OPT (Call of Duty Mobile Optimization) CODM OPT is a Magisk module built specifically for Call of Duty: Mobile to enable high-end device options and higher frame rates. It is not scripted for PUBG or other games. Features and Compatibi",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795351639514-540.webp",
     "url": "https://www.magiskmodule.com/codm-opt",
-    "updatedAt": "2026-12-08T10:11:01.813Z"
+    "updatedAt": "2026-12-08T19:29:23.112Z"
   },
   {
     "id": "cmwrpniox001490v4ej8ymxh0",
@@ -789,15 +789,15 @@
     "slug": "kpm-loader",
     "author": "@txn2z",
     "version": "1.0.0",
-    "installs": "98",
-    "downloadCount": 98,
+    "installs": "99",
+    "downloadCount": 99,
     "size": "1.36 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Features Patch and UnPatch: Patch your boot image with KernelPatch, install directly, or save to the Download folder KPM Loader: Load and unload .kpm modules with custom arguments Embed KPM: Embed modules into the kernel image to be loaded ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795344319326-63697.webp",
     "url": "https://www.magiskmodule.com/kpm-loader",
-    "updatedAt": "2026-12-08T10:58:42.939Z"
+    "updatedAt": "2026-12-08T18:31:28.780Z"
   },
   {
     "id": "cmrxyxlu90019dcqcg8xto94y",
@@ -806,14 +806,14 @@
     "author": "@Shakil_WebDev",
     "version": "7.8.2",
     "installs": "1.7k",
-    "downloadCount": 1699,
+    "downloadCount": 1700,
     "size": "11.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "COPG is a Zygisk hardware profile manager for rooted Android devices that configures per-application CPU, GPU, and 120/144 FPS display properties. It applies flagship rendering presets systemlessly through a built-in WebUI without altering ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/copg.webp",
     "url": "https://www.magiskmodule.com/copg",
-    "updatedAt": "2026-12-08T14:19:09.498Z"
+    "updatedAt": "2026-12-08T17:05:25.543Z"
   },
   {
     "id": "cmsicq0hg000n11nxdxp9ypg0",
@@ -821,15 +821,15 @@
     "slug": "kernelsugranttoast",
     "author": "@Shakil_WebDev",
     "version": "2.5",
-    "installs": "507",
-    "downloadCount": 507,
+    "installs": "508",
+    "downloadCount": 508,
     "size": "627.49 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "KernelSU Grant Toast is a lightweight root module that restores Magisk-style superuser toast notifications to KernelSU. It monitors real-time root authorization events through the system log service, immediately alerting users on-screen whe",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kernelsugranttoast.webp",
     "url": "https://www.magiskmodule.com/kernelsugranttoast",
-    "updatedAt": "2026-12-07T02:50:35.198Z"
+    "updatedAt": "2026-12-08T18:29:02.049Z"
   },
   {
     "id": "cmsrq8e5s000j3w62ce39xfbt",
@@ -854,14 +854,14 @@
     "author": "@nader295",
     "version": "5.1",
     "installs": "1.6k",
-    "downloadCount": 1632,
+    "downloadCount": 1633,
     "size": "29.20 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792737629152-449643.webp",
     "url": "https://www.magiskmodule.com/maxmanager",
-    "updatedAt": "2026-12-08T13:40:27.649Z"
+    "updatedAt": "2026-12-08T15:03:53.442Z"
   },
   {
     "id": "cmwltywln007cdiu2k7seodk1",
@@ -870,14 +870,14 @@
     "author": "@justencanete72coder",
     "version": "1.0",
     "installs": "1.0k",
-    "downloadCount": 1013,
+    "downloadCount": 1014,
     "size": "1.97 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Shinzu | Performance Z is a premium systemless performance manager for rooted Android devices. It utilizes built-in game detection to actively allocate system resources during gameplay, delivering enhanced device efficiency without permanen",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1794988771957-banner.webp",
     "url": "https://www.magiskmodule.com/shinzu-performance-z",
-    "updatedAt": "2026-12-08T13:03:22.319Z"
+    "updatedAt": "2026-12-08T15:33:12.729Z"
   },
   {
     "id": "cmwip838p0043mdgq355p8qad",
@@ -902,14 +902,14 @@
     "author": "@trianda",
     "version": "3.0",
     "installs": "1.1k",
-    "downloadCount": 1145,
+    "downloadCount": 1146,
     "size": "0.29 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Shelby Auto Thermal is a systemless Android root module adapted from Shelby ROM that disables automatic thermal throttling, kill background, and clears RAM every 5 minutes through a built-in web interface without altering core system partit",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1793208358834-230942.webp",
     "url": "https://www.magiskmodule.com/shelby-auto-thermal",
-    "updatedAt": "2026-12-08T14:23:47.521Z"
+    "updatedAt": "2026-12-08T15:09:51.640Z"
   },
   {
     "id": "cmsbkk43s000aii3ev376m0ok",
@@ -933,15 +933,15 @@
     "slug": "webui-x-portable",
     "author": "@Shakil_WebDev",
     "version": "660",
-    "installs": "753",
-    "downloadCount": 753,
+    "installs": "754",
+    "downloadCount": 754,
     "size": "28.66 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/webui-x.webp",
     "url": "https://www.magiskmodule.com/webui-x-portable",
-    "updatedAt": "2026-12-08T13:10:28.226Z"
+    "updatedAt": "2026-12-08T18:33:29.264Z"
   },
   {
     "id": "cmrtgjleo0009kfg4rvno52ek",
@@ -950,14 +950,14 @@
     "author": "@Shakil_WebDev",
     "version": "2.1.2",
     "installs": "1.2k",
-    "downloadCount": 1198,
+    "downloadCount": 1200,
     "size": "3.67 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "The ViPER4Android FX Magisk Module is an advanced DSP engine and equalizer system for rooted Android devices. It features a modernized Material Design 3 interface, bringing professional-grade audio processing, dynamic EQs, and legacy HAL or",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/viper4android.webp",
     "url": "https://www.magiskmodule.com/viper4android",
-    "updatedAt": "2026-12-08T14:37:58.418Z"
+    "updatedAt": "2026-12-08T15:33:38.134Z"
   },
   {
     "id": "cmsicpz51000j11nxtvs5lgpw",
@@ -965,15 +965,15 @@
     "slug": "sortify",
     "author": "@Shakil_WebDev",
     "version": "5.0",
-    "installs": "59",
-    "downloadCount": 59,
+    "installs": "61",
+    "downloadCount": 61,
     "size": "6.78 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Sortify is a Magisk and KernelSU module that automatically organizes the Android download folder into categorized subfolders. Running silently in the background, it sorts documents, media, and archives while skipping incomplete downloads to",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/sortify.webp",
     "url": "https://www.magiskmodule.com/sortify",
-    "updatedAt": "2026-12-05T10:25:15.025Z"
+    "updatedAt": "2026-12-08T18:41:27.706Z"
   },
   {
     "id": "cmsygwrep000411zu92ugst2y",
@@ -981,15 +981,15 @@
     "slug": "meta-hybrid-mount",
     "author": "@Shakil_WebDev",
     "version": "6.2.6",
-    "installs": "648",
-    "downloadCount": 648,
+    "installs": "649",
+    "downloadCount": 649,
     "size": "5.20 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "Hybrid Mount is a mount orchestration metamodule for A ndroid devices rooted with KernelSU or APatch. It safely merges module files into system partitions using a unified policy engine powered by OverlayFS, Magic Mount, and Kasumi backends,",
+    "summary": "Hybrid Mount is a mount orchestration metamodule for Android devices rooted with KernelSU or APatch. It safely merges module files into system partitions using a unified policy engine powered by OverlayFS, Magic Mount, and Kasumi backends, ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/meta-hybrid_mount.webp",
     "url": "https://www.magiskmodule.com/meta-hybrid-mount",
-    "updatedAt": "2026-12-08T12:59:05.843Z"
+    "updatedAt": "2026-12-08T18:36:24.897Z"
   },
   {
     "id": "cmw4zs3r10010xgs690yqtf3i",
@@ -1013,15 +1013,15 @@
     "slug": "bass-boost",
     "author": "@Shakil_WebDev",
     "version": "bassboost",
-    "installs": "891",
-    "downloadCount": 891,
+    "installs": "894",
+    "downloadCount": 894,
     "size": "15.67 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Bass Boost is a minimal, UI-free system service that increases low-frequency audio on the global output mix. It attaches audio effects directly to session zero, delivering persistent, hardware-level bass amplification systemlessly via root ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/bassboost-app-icon-1794034268487.webp",
     "url": "https://www.magiskmodule.com/bass-boost",
-    "updatedAt": "2026-12-08T14:27:02.769Z"
+    "updatedAt": "2026-12-08T19:06:21.857Z"
   },
   {
     "id": "cmskoru65001pnmp2aggnvblc",
@@ -1040,36 +1040,20 @@
     "updatedAt": "2026-12-06T13:05:04.940Z"
   },
   {
-    "id": "cms3down40015ob0k2hgodet6",
-    "name": "Frosty",
-    "slug": "frosty",
-    "author": "@Shakil_WebDev",
-    "version": "4.6",
-    "installs": "401",
-    "downloadCount": 401,
-    "size": "841.41 KB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/frosty.webp",
-    "url": "https://www.magiskmodule.com/frosty",
-    "updatedAt": "2026-12-07T20:56:48.072Z"
-  },
-  {
     "id": "cms0nkrfw0001xbqp43mrlbht",
     "name": "Kernel Enhancer",
     "slug": "kernelenhancer",
     "author": "@Shakil_WebDev",
     "version": "6.0",
     "installs": "1.1k",
-    "downloadCount": 1063,
+    "downloadCount": 1067,
     "size": "2.51 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kernel-enhancer.webp",
     "url": "https://www.magiskmodule.com/kernelenhancer",
-    "updatedAt": "2026-12-08T14:23:05.909Z"
+    "updatedAt": "2026-12-08T18:38:23.275Z"
   },
   {
     "id": "cms4e4yh3000b1394b31de6lh",
@@ -1077,15 +1061,15 @@
     "slug": "rclone-fuse3-magisk",
     "author": "@Shakil_WebDev",
     "version": "1.76.0",
-    "installs": "146",
-    "downloadCount": 146,
+    "installs": "147",
+    "downloadCount": 147,
     "size": "37.15 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/rclone-fuse3-magisk.webp",
     "url": "https://www.magiskmodule.com/rclone-fuse3-magisk",
-    "updatedAt": "2026-12-06T19:05:22.992Z"
+    "updatedAt": "2026-12-08T15:43:59.911Z"
   },
   {
     "id": "cms3l4z9o0003fwiqy7xylj7r",
@@ -1094,14 +1078,14 @@
     "author": "@Shakil_WebDev",
     "version": "1.5.3",
     "installs": "3.0k",
-    "downloadCount": 2998,
+    "downloadCount": 3004,
     "size": "6.33 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/zygisk-next.webp",
     "url": "https://www.magiskmodule.com/zygisknext",
-    "updatedAt": "2026-12-08T14:15:14.920Z"
+    "updatedAt": "2026-12-08T21:22:17.166Z"
   },
   {
     "id": "cmw6msedl002gxgs67q087d12",
@@ -1110,14 +1094,14 @@
     "author": "@Shakil_WebDev",
     "version": "v2.0.2",
     "installs": "1.4k",
-    "downloadCount": 1429,
+    "downloadCount": 1430,
     "size": "2.14 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/lumina-tweaks-icon-1794070084530.webp",
     "url": "https://www.magiskmodule.com/lumina-tweaks",
-    "updatedAt": "2026-12-08T10:28:25.458Z"
+    "updatedAt": "2026-12-08T15:55:03.785Z"
   },
   {
     "id": "cmw4e60xg000hxgs6ms72wz31",
@@ -1125,15 +1109,15 @@
     "slug": "mtktweaks-zen-pro",
     "author": "@jaoydbacor",
     "version": "4.5",
-    "installs": "643",
-    "downloadCount": 643,
+    "installs": "645",
+    "downloadCount": 645,
     "size": "339.86 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "MTKTweaks Zen Pro is a system optimization module designed exclusively for rooted devices with MediaTek (MTK) processors. About The Module This module is specifically built for devices running on an MTK SoC. It is highly recommended to use ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1793934305330-dreamy-anime-girl-stockcake.webp",
     "url": "https://www.magiskmodule.com/mtktweaks-zen-pro",
-    "updatedAt": "2026-12-08T14:05:57.723Z"
+    "updatedAt": "2026-12-08T20:29:05.446Z"
   },
   {
     "id": "cmrlc4v2f00048jx3fie7a7ab",
@@ -1141,15 +1125,15 @@
     "slug": "ashlooper",
     "author": "@Shakil_WebDev",
     "version": "10.1",
-    "installs": "207",
-    "downloadCount": 207,
+    "installs": "209",
+    "downloadCount": 209,
     "size": "1.21 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "AshReXcue is an advanced boot protection module for Magisk, KernelSU, and APatch. Instead of disabling all root modules during a crash, it uses smart differential analysis to identify and disable only the problematic file, managed through a",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/ashlooper.webp",
     "url": "https://www.magiskmodule.com/ashlooper",
-    "updatedAt": "2026-12-07T13:54:45.421Z"
+    "updatedAt": "2026-12-09T00:48:28.277Z"
   },
   {
     "id": "cmw0fgryo0009jw8whoi7m327",
@@ -1157,15 +1141,15 @@
     "slug": "turbo-performance",
     "author": "@turbofficial",
     "version": "1.9",
-    "installs": "544",
-    "downloadCount": 544,
+    "installs": "547",
+    "downloadCount": 547,
     "size": "16.78 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Turbo Performance - System & ZRAM Monitor An advanced, AI-optimized Android root module engineered to stabilize system performance, maximize available memory with a dynamic ZRAM engine, and provide a full-fledged real-time live web interfac",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1793694621838-1692.webp",
     "url": "https://www.magiskmodule.com/turbo-performance",
-    "updatedAt": "2026-12-08T10:59:48.615Z"
+    "updatedAt": "2026-12-08T21:05:36.350Z"
   },
   {
     "id": "cmt5qfrai002n145nwajipx6c",
@@ -1173,15 +1157,15 @@
     "slug": "auriya-2",
     "author": "@Shakil_WebDev",
     "version": "2.2.2",
-    "installs": "414",
-    "downloadCount": 414,
+    "installs": "416",
+    "downloadCount": 416,
     "size": "3.84 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/auriya.webp?v=1787485080111",
     "url": "https://www.magiskmodule.com/auriya-2",
-    "updatedAt": "2026-12-07T16:19:54.583Z"
+    "updatedAt": "2026-12-09T02:58:17.575Z"
   },
   {
     "id": "cmrwdkoem000nuyv80r0ojg8x",
@@ -1190,14 +1174,14 @@
     "author": "@Shakil_WebDev",
     "version": "1.9",
     "installs": "1.1k",
-    "downloadCount": 1147,
+    "downloadCount": 1148,
     "size": "16.78 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/turbo-performance.webp",
     "url": "https://www.magiskmodule.com/turbo-performance-magisk",
-    "updatedAt": "2026-12-08T09:29:58.128Z"
+    "updatedAt": "2026-12-08T18:31:17.107Z"
   },
   {
     "id": "cmrntx4ir000pz38v6rvvyjuq",
@@ -1222,14 +1206,14 @@
     "author": "@mystivaracreator",
     "version": "3.0.2",
     "installs": "1.4k",
-    "downloadCount": 1377,
+    "downloadCount": 1379,
     "size": "9.60 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791570353062-41746.webp",
     "url": "https://www.magiskmodule.com/coreflow-autonomous-engine",
-    "updatedAt": "2026-12-08T06:49:43.510Z"
+    "updatedAt": "2026-12-09T02:19:49.505Z"
   },
   {
     "id": "cmv9wcol2000mqnecvp9vw2b8",
@@ -1237,15 +1221,15 @@
     "slug": "gray-ravens-gki",
     "author": "@Shakil_WebDev",
     "version": "Zenithed-V8-Zios",
-    "installs": "385",
-    "downloadCount": 385,
+    "installs": "389",
+    "downloadCount": 389,
     "size": "16.32 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gray-ravens-gki-icon-1792090778657.webp",
     "url": "https://www.magiskmodule.com/gray-ravens-gki",
-    "updatedAt": "2026-12-05T12:07:27.001Z"
+    "updatedAt": "2026-12-09T02:20:43.857Z"
   },
   {
     "id": "cmv2kbym1000n3fqd5p38sl41",
@@ -1254,14 +1238,14 @@
     "author": "@ahmedyasir2023",
     "version": "14.0.0",
     "installs": "1.1k",
-    "downloadCount": 1064,
+    "downloadCount": 1065,
     "size": "0.15 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791646945272-AY_LIGHTNING_PRO_V5_1_512.webp",
     "url": "https://www.magiskmodule.com/ay-lightning-pro",
-    "updatedAt": "2026-12-08T00:01:19.953Z"
+    "updatedAt": "2026-12-09T02:59:23.538Z"
   },
   {
     "id": "cmvebf77s000112llyrf6ujvs",
@@ -1270,14 +1254,14 @@
     "author": "@ahmedyasir2023",
     "version": "3.0.0",
     "installs": "1.2k",
-    "downloadCount": 1230,
+    "downloadCount": 1233,
     "size": "0.16 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AY Wifi Booster v3.0 — Black & Gold Edition Smarter Connectivity. Cleaner Control. Better Experience. Take control of your Wi-Fi experience with AY Wifi Booster v3.0 , designed for KernelSU Next with a sleek Black & Gold identity, improved ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792357573959-AY_Wifi_Booster_Thumbnail_512x512.webp",
     "url": "https://www.magiskmodule.com/ay-wifi-booster",
-    "updatedAt": "2026-12-08T13:04:12.471Z"
+    "updatedAt": "2026-12-09T02:58:46.140Z"
   },
   {
     "id": "cmvd8gvjx0007fbr1y27opnhh",
@@ -1285,15 +1269,15 @@
     "slug": "ay-zram-swap-optimizer-ultimate-pro",
     "author": "@ahmedyasir2023",
     "version": "16.0.0",
-    "installs": "939",
-    "downloadCount": 939,
+    "installs": "940",
+    "downloadCount": 940,
     "size": "0.03 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AY ZRAM & Swap Optimizer Ultimate v16.0.0 Advanced Android Virtual Memory Management. Safety-First, Kernel-Aware, Reversible. AY ZRAM & Swap Optimizer Ultimate is a safety-focused Android root module designed for conservative virtual memory",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792292147132-AY_ZRAM_Swap_Optimizer_V15_Thumbnail_512x512.webp",
     "url": "https://www.magiskmodule.com/ay-zram-swap-optimizer-ultimate-pro",
-    "updatedAt": "2026-12-08T12:47:25.504Z"
+    "updatedAt": "2026-12-08T16:10:21.303Z"
   },
   {
     "id": "cmvee5e6u000312llbr2vmoli",
@@ -1317,15 +1301,15 @@
     "slug": "ay-art-turbo",
     "author": "@ahmedyasir2023",
     "version": "3.1.0",
-    "installs": "563",
-    "downloadCount": 563,
+    "installs": "568",
+    "downloadCount": 568,
     "size": "0.04 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AY ART Turbo v3.1.0 - Black & Gold Edition Smarter ART Optimization. Better Control. Safer Execution. AY ART Turbo is a lightweight Android optimization module designed to improve app-code compilation management through Android's native ART",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1793134257543-AY_ART_Turbo_Thumbnail_512.webp",
     "url": "https://www.magiskmodule.com/ay-art-turbo",
-    "updatedAt": "2026-12-08T13:42:32.631Z"
+    "updatedAt": "2026-12-09T00:58:09.482Z"
   },
   {
     "id": "cmv8wno7a000onj293i0x09vq",
@@ -1334,14 +1318,14 @@
     "author": "@ahmedyasir2023",
     "version": "6.0.0",
     "installs": "2.0k",
-    "downloadCount": 2030,
+    "downloadCount": 2040,
     "size": "0.24 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AY Touch Speed Up X ULTIMATE is an advanced Android system module designed to optimize supported touch-panel gaming modes, provide intelligent game-aware control, and deliver a clean system-management experience. Built with a focus on compa",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792030444100-Touch_Speed_Up.webp",
     "url": "https://www.magiskmodule.com/touch-speed-up",
-    "updatedAt": "2026-12-08T14:16:46.303Z"
+    "updatedAt": "2026-12-08T20:42:43.074Z"
   },
   {
     "id": "cmr7pa7pt00ol144p2ah3xh5p",
@@ -1350,14 +1334,14 @@
     "author": "@fuckyoustan",
     "version": "15.0",
     "installs": "1.7k",
-    "downloadCount": 1683,
+    "downloadCount": 1685,
     "size": "0.12 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Licking Thermal is a Magisk module designed to automatically disable thermal throttling on Android devices during gaming sessions. It temporarily bypasses CPU and GPU power limits for specific applications, restoring standard thermal protec",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Licking-Thermal.webp",
     "url": "https://www.magiskmodule.com/licking-thermal",
-    "updatedAt": "2026-12-08T13:02:16.829Z"
+    "updatedAt": "2026-12-08T17:46:50.208Z"
   },
   {
     "id": "cmvpfvrwx0001t8cwuboe1e52",
@@ -1365,15 +1349,15 @@
     "slug": "celestial-kernel-tweak",
     "author": "@Kzyoo",
     "version": "1.8",
-    "installs": "584",
-    "downloadCount": 584,
+    "installs": "585",
+    "downloadCount": 585,
     "size": "221.75 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1793030193680-Celestial_Kernel_Tweaks.webp",
     "url": "https://www.magiskmodule.com/celestial-kernel-tweak",
-    "updatedAt": "2026-12-08T11:58:50.379Z"
+    "updatedAt": "2026-12-08T18:19:34.415Z"
   },
   {
     "id": "cms1ekju9000uqlv5uv4htvyk",
@@ -1381,15 +1365,15 @@
     "slug": "dynamic-system-tweaks-magisk-module",
     "author": "@Shakil_WebDev",
     "version": "4.9",
-    "installs": "524",
-    "downloadCount": 524,
+    "installs": "525",
+    "downloadCount": 525,
     "size": "9.14 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/dynamic-system-tweaks-magisk-module.webp",
     "url": "https://www.magiskmodule.com/dynamic-system-tweaks-magisk-module",
-    "updatedAt": "2026-12-08T09:56:52.672Z"
+    "updatedAt": "2026-12-08T16:12:37.137Z"
   },
   {
     "id": "cmvpg9qss0003t8cwxeyvehny",
@@ -1398,14 +1382,14 @@
     "author": "@Shakil_WebDev",
     "version": "102",
     "installs": "1.0k",
-    "downloadCount": 1043,
+    "downloadCount": 1046,
     "size": "3.31 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/better-fastcharge-icon-1793031245268.webp",
     "url": "https://www.magiskmodule.com/better-fastcharge",
-    "updatedAt": "2026-12-08T13:36:47.074Z"
+    "updatedAt": "2026-12-08T21:06:11.137Z"
   },
   {
     "id": "cmstb3ipr001aaodses8wt4a6",
@@ -1413,15 +1397,15 @@
     "slug": "audio-misc-settings",
     "author": "@Shakil_WebDev",
     "version": "1.3.12",
-    "installs": "489",
-    "downloadCount": 489,
+    "installs": "492",
+    "downloadCount": 492,
     "size": "27.76 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/audio-misc-settings.webp",
     "url": "https://www.magiskmodule.com/audio-misc-settings",
-    "updatedAt": "2026-12-08T13:37:54.418Z"
+    "updatedAt": "2026-12-08T19:11:47.380Z"
   },
   {
     "id": "cmqr6tp9a009ith8ktlczntp0",
@@ -1446,14 +1430,14 @@
     "author": "@miyukiysha154del",
     "version": "1.0",
     "installs": "1.2k",
-    "downloadCount": 1239,
+    "downloadCount": 1240,
     "size": "114.64 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792955587240-401.webp",
     "url": "https://www.magiskmodule.com/smooth-ui-aosp",
-    "updatedAt": "2026-12-08T14:33:41.262Z"
+    "updatedAt": "2026-12-08T15:33:07.024Z"
   },
   {
     "id": "cmqtkr5v40009ooekscjlvrai",
@@ -1494,14 +1478,14 @@
     "author": "@Chedps",
     "version": "1.3.0",
     "installs": "3.1k",
-    "downloadCount": 3115,
+    "downloadCount": 3134,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "HDR and 120 FPS Graphics Configuration for Rooted Devices Play smooth. Play better. This module is designed to configure high-definition graphics profiles and higher frame rate presets on rooted Android devices. Supported Graphics and Frame",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792575616651-3584.webp",
     "url": "https://www.magiskmodule.com/hdr-120fps",
-    "updatedAt": "2026-12-08T14:12:02.505Z"
+    "updatedAt": "2026-12-08T20:52:14.209Z"
   },
   {
     "id": "cmve58pxk000qylijq8k9mk5l",
@@ -1530,7 +1514,7 @@
     "size": "3.19 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "Partisi Dumper is a root-level Android utility built to safely extract raw block storage partitions. Utilizing libsu , it enables bit-by-bit hardware integrity verification and batch backups of active system images without risking system st",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/partisidumper-icon-1790241809263.webp",
     "url": "https://www.magiskmodule.com/partisi-dumper",
     "updatedAt": "2026-12-06T06:26:53.197Z"
@@ -1573,15 +1557,15 @@
     "slug": "ay-thermal-phantom-x",
     "author": "@ahmedyasir2023",
     "version": "1.0.0",
-    "installs": "559",
-    "downloadCount": 559,
+    "installs": "561",
+    "downloadCount": 561,
     "size": "0.02 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AY THERMAL PHANTOM X | ULTIMATE v1.0.0 The Next Generation of Android Thermal Intelligence A powerful evolution in thermal management, sustained performance, intelligent monitoring, and system protection. AY Thermal Phantom X v1.0.0 introdu",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1792294904881-AY_Thermal_Phantom_X_Thumbnail_512x512.webp",
     "url": "https://www.magiskmodule.com/ay-thermal-phantom-x",
-    "updatedAt": "2026-12-08T13:57:13.102Z"
+    "updatedAt": "2026-12-08T17:57:47.299Z"
   },
   {
     "id": "cmrxf87zf002ccfvpinuht8za",
@@ -1589,15 +1573,15 @@
     "slug": "bootstudio",
     "author": "@Shakil_WebDev",
     "version": "BootStudio-v2.0.1",
-    "installs": "388",
-    "downloadCount": 388,
+    "installs": "389",
+    "downloadCount": 389,
     "size": "10.82 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Boot Studio is a root-enabled Android application and Magisk module designed to manage, preview, and apply custom boot animations systemlessly. It allows users to browse a community store or package their own animations without modifying th",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/boot-studio.webp",
     "url": "https://www.magiskmodule.com/bootstudio",
-    "updatedAt": "2026-12-07T11:50:14.711Z"
+    "updatedAt": "2026-12-08T14:54:28.399Z"
   },
   {
     "id": "cmu693x590050h6vat7e6n5e3",
@@ -1622,14 +1606,14 @@
     "author": "@Shakil_WebDev",
     "version": "205",
     "installs": "1.5k",
-    "downloadCount": 1497,
+    "downloadCount": 1514,
     "size": "541.88 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/mountify.webp",
     "url": "https://www.magiskmodule.com/mountify",
-    "updatedAt": "2026-12-08T12:48:53.767Z"
+    "updatedAt": "2026-12-08T19:40:42.247Z"
   },
   {
     "id": "cmv8c6br20001ajgs2f5zj996",
@@ -1653,15 +1637,15 @@
     "slug": "pubg-fps-boost",
     "author": "@officialomor",
     "version": "2.0",
-    "installs": "553",
-    "downloadCount": 553,
+    "installs": "555",
+    "downloadCount": 555,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "PUBG Mobile FPS & Performance Booster (Pro Edition) Transform your Android gaming experience into an ultra-smooth, iPhone-level zero-lag session! Designed specifically for high-performance gaming and heavy optimization. Key Features Max CPU",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791884455947-15930.webp",
     "url": "https://www.magiskmodule.com/pubg-fps-boost",
-    "updatedAt": "2026-12-08T14:12:34.332Z"
+    "updatedAt": "2026-12-08T15:51:39.416Z"
   },
   {
     "id": "cms3dv5zi001mob0kot7ewn58",
@@ -1670,14 +1654,14 @@
     "author": "@Shakil_WebDev",
     "version": "3.4.2",
     "installs": "1.2k",
-    "downloadCount": 1219,
+    "downloadCount": 1221,
     "size": "15.91 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kernelsu-next.webp",
     "url": "https://www.magiskmodule.com/kernelsu-next",
-    "updatedAt": "2026-12-08T10:02:24.274Z"
+    "updatedAt": "2026-12-08T19:27:58.387Z"
   },
   {
     "id": "cmseqspy700433lizwp0tzqr9",
@@ -1722,7 +1706,7 @@
     "size": "831.20 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "Bipan is an advanced anti-fingerprinting sandbox for Android devices that operates on a per-app basis. It applies runtime patches to specific apps, preventing them from accessing sensitive device identifiers, sensor data, and network detail",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/bipan.webp",
     "url": "https://www.magiskmodule.com/bipan",
     "updatedAt": "2026-11-29T02:38:20.251Z"
@@ -1733,15 +1717,15 @@
     "slug": "the-next-ultimatum",
     "author": "@lieshihuang",
     "version": "12.1",
-    "installs": "777",
-    "downloadCount": 777,
+    "installs": "778",
+    "downloadCount": 778,
     "size": "6.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Next Ultimatum v12.1 A performance and gaming booster module based on native shell scripts, featuring a KSU WebUI interface. Designed to be lightweight, requiring no additional APK installations. ✨ Key Features Auto Gaming Booster (Daem",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791371314444-thumbnail.webp",
     "url": "https://www.magiskmodule.com/the-next-ultimatum",
-    "updatedAt": "2026-12-08T09:51:51.863Z"
+    "updatedAt": "2026-12-08T17:06:16.437Z"
   },
   {
     "id": "cmu69qs080052h6vaaiq6k73f",
@@ -1765,15 +1749,15 @@
     "slug": "vr-display",
     "author": "@Shakil_WebDev",
     "version": "1.6",
-    "installs": "175",
-    "downloadCount": 175,
+    "installs": "177",
+    "downloadCount": 177,
     "size": "1.07 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The VR Display KernelSU and Magisk module automatically enables desktop mode when connecting USB-C VR glasses. It systemlessly bypasses Android's external display prompt and installs the VR Monitor app to manage internal screen and touch co",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/vr-display-icon-1791366211827.webp",
     "url": "https://www.magiskmodule.com/vr-display",
-    "updatedAt": "2026-12-07T17:59:43.033Z"
+    "updatedAt": "2026-12-08T18:17:32.673Z"
   },
   {
     "id": "cmu6agpzj005bh6van09mo8ew",
@@ -1781,15 +1765,15 @@
     "slug": "extra-dim-toggle",
     "author": "@Shakil_WebDev",
     "version": "1.3.0",
-    "installs": "111",
-    "downloadCount": 111,
+    "installs": "112",
+    "downloadCount": 112,
     "size": "808.16 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/extra-dim-toggle-icon-1791366788782.webp",
     "url": "https://www.magiskmodule.com/extra-dim-toggle",
-    "updatedAt": "2026-12-07T19:39:47.474Z"
+    "updatedAt": "2026-12-08T18:23:10.066Z"
   },
   {
     "id": "cms22os5g001mhm7uogjkav42",
@@ -1798,14 +1782,14 @@
     "author": "@Shakil_WebDev",
     "version": "5.2.2",
     "installs": "1.4k",
-    "downloadCount": 1358,
+    "downloadCount": 1364,
     "size": "2.20 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/encore.webp",
     "url": "https://www.magiskmodule.com/encore-tweaks",
-    "updatedAt": "2026-12-08T14:36:26.025Z"
+    "updatedAt": "2026-12-08T17:38:27.789Z"
   },
   {
     "id": "cmrxl37uv0009dcqckyzuja52",
@@ -1814,14 +1798,14 @@
     "author": "@Shakil_WebDev",
     "version": "5.0",
     "installs": "4.8k",
-    "downloadCount": 4757,
+    "downloadCount": 4767,
     "size": "1.80 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/touch-enhancer.webp",
     "url": "https://www.magiskmodule.com/super-fast-touch-screen",
-    "updatedAt": "2026-12-08T14:18:37.297Z"
+    "updatedAt": "2026-12-08T19:12:46.731Z"
   },
   {
     "id": "cmsklrrf40012nmp233upj8sh",
@@ -1878,14 +1862,14 @@
     "author": "@dumpdumpdump74oss",
     "version": "14.0",
     "installs": "2.3k",
-    "downloadCount": 2338,
+    "downloadCount": 2343,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The ZRAM & Memory Optimizer Ultimate module is an elite-grade system optimization tool engineered to eliminate micro-stutters, prevent frame drops during heavy gaming, and maximize multitasking efficiency. I put this together for my daily d",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1790370590794-91189.webp",
     "url": "https://www.magiskmodule.com/zram-memory-optimizer-ultimate",
-    "updatedAt": "2026-12-08T14:25:02.790Z"
+    "updatedAt": "2026-12-08T18:43:05.236Z"
   },
   {
     "id": "cmtx8wxqr001gnsos7bcfmqer",
@@ -1914,7 +1898,7 @@
     "size": "143.20 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "td2tdr is a background synchronization tool for the Top Drives mobile game. It automatically extracts and copies the local Garage.dat file into user-accessible storage while providing an embedded WebUI to monitor synchronization status, tra",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/td2tdr-icon-1788612283915.webp",
     "url": "https://www.magiskmodule.com/td2tdr",
     "updatedAt": "2026-12-02T15:37:22.938Z"
@@ -1925,15 +1909,15 @@
     "slug": "gameunlocker",
     "author": "@Shakil_WebDev",
     "version": "2.3.0",
-    "installs": "9.9k",
-    "downloadCount": 9901,
+    "installs": "10.0k",
+    "downloadCount": 9957,
     "size": "3.16 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "GameUnlocker is an advanced Zygisk module designed to optimize your Android device's hardware configuration at the native level. By securely adjusting system properties during game initialization, it helps compatible games recognize optimal",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/game-unlocker.webp",
     "url": "https://www.magiskmodule.com/gameunlocker",
-    "updatedAt": "2026-12-08T14:14:16.980Z"
+    "updatedAt": "2026-12-09T03:23:06.388Z"
   },
   {
     "id": "cmu6dp4ip006th6vabh7xip2x",
@@ -1941,15 +1925,15 @@
     "slug": "random-bootanimation",
     "author": "@Shakil_WebDev",
     "version": "1.1.2",
-    "installs": "303",
-    "downloadCount": 303,
+    "installs": "305",
+    "downloadCount": 305,
     "size": "38.77 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Random Bootanimation module is a KernelSU Next add-on that automatically selects and applies a different boot animation on every restart. It operates entirely systemlessly, storing files in your data partition to survive module updates ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/random-bootanimation-icon-1789803729677.webp",
     "url": "https://www.magiskmodule.com/random-bootanimation",
-    "updatedAt": "2026-12-08T13:02:28.459Z"
+    "updatedAt": "2026-12-08T18:19:41.705Z"
   },
   {
     "id": "cmu6cw2ax006lh6va9t3b6uiw",
@@ -1957,15 +1941,15 @@
     "slug": "wi-fi-6ghz-7",
     "author": "@Shakil_WebDev",
     "version": "15",
-    "installs": "984",
-    "downloadCount": 984,
+    "installs": "986",
+    "downloadCount": 986,
     "size": "37.43 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/wi-fi-6ghz-7-icon-1789805716830.webp",
     "url": "https://www.magiskmodule.com/wi-fi-6ghz-7",
-    "updatedAt": "2026-12-08T14:25:39.695Z"
+    "updatedAt": "2026-12-08T17:50:27.181Z"
   },
   {
     "id": "cmu6ct4ri006jh6va7cu5gpzr",
@@ -1989,15 +1973,15 @@
     "slug": "bluetooth-volume-booster",
     "author": "@Shakil_WebDev",
     "version": "1.9",
-    "installs": "547",
-    "downloadCount": 547,
+    "installs": "548",
+    "downloadCount": 548,
     "size": "14.43 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/bluetooth-volume-booster-icon-1789926880714.webp",
     "url": "https://www.magiskmodule.com/bluetooth-volume-booster",
-    "updatedAt": "2026-12-08T11:45:49.543Z"
+    "updatedAt": "2026-12-08T15:25:48.205Z"
   },
   {
     "id": "cmu6c6x400069h6va9ffos0np",
@@ -2037,15 +2021,15 @@
     "slug": "scalpel",
     "author": "@Shakil_WebDev",
     "version": "0.1.27",
-    "installs": "186",
-    "downloadCount": 186,
+    "installs": "187",
+    "downloadCount": 187,
     "size": "3.74 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/scalpel-icon-1789862271920.webp",
     "url": "https://www.magiskmodule.com/scalpel",
-    "updatedAt": "2026-12-07T12:18:35.705Z"
+    "updatedAt": "2026-12-08T18:32:03.072Z"
   },
   {
     "id": "cmu6asek7005hh6vaifgkgd7q",
@@ -2069,15 +2053,15 @@
     "slug": "gsi-brightness-fix",
     "author": "@Shakil_WebDev",
     "version": "magisk-modules",
-    "installs": "250",
-    "downloadCount": 250,
+    "installs": "252",
+    "downloadCount": 252,
     "size": "3.33 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "This systemless boot script corrects dark screen issues on Infinix phones running GSIs. By matching the panel's true backlight scaling value without altering the /system partition, it ensures normal display illumination across custom Androi",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gsi-brightness-fix-icon-1790242598924.webp",
     "url": "https://www.magiskmodule.com/gsi-brightness-fix",
-    "updatedAt": "2026-12-08T12:13:40.752Z"
+    "updatedAt": "2026-12-09T01:40:20.601Z"
   },
   {
     "id": "cmtplxbms000dbffd82yw41o6",
@@ -2117,15 +2101,15 @@
     "slug": "permanent-log-disabler",
     "author": "@dumpdumpdump74oss",
     "version": "3.0",
-    "installs": "961",
-    "downloadCount": 961,
+    "installs": "963",
+    "downloadCount": 963,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Permanent Log Disabler Ultimate module is a hardcore, elite-tier system optimization tool built to eliminate 100% of background CPU loads caused by runaway logging daemons, crash trackers, and kernel debugging spam. I put this together ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1790369714670-91169.webp",
     "url": "https://www.magiskmodule.com/permanent-log-disabler",
-    "updatedAt": "2026-12-08T10:08:13.229Z"
+    "updatedAt": "2026-12-08T23:55:25.516Z"
   },
   {
     "id": "cmu6c0exi0063h6vaqwif4cqh",
@@ -2133,15 +2117,15 @@
     "slug": "trigger",
     "author": "@Shakil_WebDev",
     "version": "1.4.0",
-    "installs": "105",
-    "downloadCount": 105,
+    "installs": "106",
+    "downloadCount": 106,
     "size": "266.12 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Trigger is an automation and environment configuration module for Magisk, KernelSU, and APatch. It systemlessly executes shell scripts on app launch or device boot, spoofs device models without Zygisk, and removes the ColorOS temperature wa",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/trigger-icon-1790183206372.webp",
     "url": "https://www.magiskmodule.com/trigger",
-    "updatedAt": "2026-12-08T11:02:10.965Z"
+    "updatedAt": "2026-12-08T17:46:26.812Z"
   },
   {
     "id": "cmu6c2c130065h6va1ahta4c1",
@@ -2166,14 +2150,14 @@
     "author": "@kaminarich",
     "version": "3.9",
     "installs": "1.5k",
-    "downloadCount": 1482,
+    "downloadCount": 1483,
     "size": "0.24 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/FPSGO.webp",
     "url": "https://www.magiskmodule.com/kamigo-fpsgo-tweak",
-    "updatedAt": "2026-12-08T14:21:02.436Z"
+    "updatedAt": "2026-12-08T17:54:56.447Z"
   },
   {
     "id": "cmsm9n6k6000vkirtu7n4grbr",
@@ -2181,15 +2165,15 @@
     "slug": "onyxzygisk",
     "author": "@Shakil_WebDev",
     "version": "1.09",
-    "installs": "604",
-    "downloadCount": 604,
+    "installs": "605",
+    "downloadCount": 605,
     "size": "3.88 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/onyxzygisk.webp",
     "url": "https://www.magiskmodule.com/onyxzygisk",
-    "updatedAt": "2026-12-06T23:05:29.641Z"
+    "updatedAt": "2026-12-08T17:50:51.151Z"
   },
   {
     "id": "cmu6dicjx006rh6vara4t8jpm",
@@ -2229,15 +2213,15 @@
     "slug": "magisk-asoulopt",
     "author": "@Shakil_WebDev",
     "version": "Kana",
-    "installs": "529",
-    "downloadCount": 529,
+    "installs": "530",
+    "downloadCount": 530,
     "size": "19.03 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/magisk_asoulopt.webp",
     "url": "https://www.magiskmodule.com/magisk-asoulopt",
-    "updatedAt": "2026-12-08T05:20:51.961Z"
+    "updatedAt": "2026-12-08T15:12:02.338Z"
   },
   {
     "id": "cmu4epm2o0004114zubmpk88l",
@@ -2245,15 +2229,15 @@
     "slug": "zram-guardian",
     "author": "@Java_nih_deks",
     "version": "1.0.0",
-    "installs": "436",
-    "downloadCount": 436,
+    "installs": "437",
+    "downloadCount": 437,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1789581654527-Zram_Guardian.webp",
     "url": "https://www.magiskmodule.com/zram-guardian",
-    "updatedAt": "2026-12-08T11:51:14.135Z"
+    "updatedAt": "2026-12-08T19:38:52.767Z"
   },
   {
     "id": "cmr7pa7yu00zz144pb8fhivkf",
@@ -2278,14 +2262,14 @@
     "author": "@Shakil_WebDev",
     "version": "2.8.2",
     "installs": "1.3k",
-    "downloadCount": 1270,
+    "downloadCount": 1276,
     "size": "1.35 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/rti-raw-touch-input.webp",
     "url": "https://www.magiskmodule.com/rti",
-    "updatedAt": "2026-12-08T14:21:23.812Z"
+    "updatedAt": "2026-12-09T00:15:54.310Z"
   },
   {
     "id": "cmtx8oq0n001ensos6a4444il",
@@ -2293,15 +2277,15 @@
     "slug": "gturbo",
     "author": "@CLEVERdumb",
     "version": "2.0",
-    "installs": "788",
-    "downloadCount": 788,
+    "installs": "789",
+    "downloadCount": 789,
     "size": "1.96 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "GTurbo is a systemless root module designed to unlock the hardware capabilities of your device. It introduces dynamic performance scaling, battery management, and advanced AI detection adjustments to directly enhance processing speeds and i",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1789148272018-GTurbo.webp",
     "url": "https://www.magiskmodule.com/gturbo",
-    "updatedAt": "2026-12-08T10:09:58.585Z"
+    "updatedAt": "2026-12-09T06:32:36.346Z"
   },
   {
     "id": "cmrzr578e00338g0plb2kwuyc",
@@ -2309,15 +2293,15 @@
     "slug": "luminpro",
     "author": "@Shakil_WebDev",
     "version": "2.5.0",
-    "installs": "323",
-    "downloadCount": 323,
+    "installs": "324",
+    "downloadCount": 324,
     "size": "1.46 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Lumin Pro is a display-modification module that overrides the default Android foreground brightness cap, pushing screens to their true hardware peak. Powered by a Rust-native binary, it dynamically scales display limits for maximum outdoor ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/luminpro.webp",
     "url": "https://www.magiskmodule.com/luminpro",
-    "updatedAt": "2026-12-08T13:45:07.725Z"
+    "updatedAt": "2026-12-09T00:45:52.591Z"
   },
   {
     "id": "cmtx8avr7001cnsosiz6clf4t",
@@ -2325,15 +2309,15 @@
     "slug": "thermalcore",
     "author": "@Xia",
     "version": "1.0",
-    "installs": "508",
-    "downloadCount": 508,
+    "installs": "509",
+    "downloadCount": 509,
     "size": "0.68 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "ThermalCore is a systemless root binary utilizing unsupervised machine learning for advanced thermal mitigation. It intelligently manages device throttling to prevent severe overheating while maintaining a stable FPS floor without permanent",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1789147626305-ThermalCore.webp",
     "url": "https://www.magiskmodule.com/thermalcore",
-    "updatedAt": "2026-12-08T10:03:45.436Z"
+    "updatedAt": "2026-12-08T18:39:07.406Z"
   },
   {
     "id": "cmtvuze0600031044bdk54cud",
@@ -2341,15 +2325,15 @@
     "slug": "ram-reduce",
     "author": "@Shakil_WebDev",
     "version": "Magisk",
-    "installs": "366",
-    "downloadCount": 366,
+    "installs": "370",
+    "downloadCount": 370,
     "size": "4.06 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/ram-reduce-icon-1789065028480.webp",
     "url": "https://www.magiskmodule.com/ram-reduce",
-    "updatedAt": "2026-12-07T11:48:12.430Z"
+    "updatedAt": "2026-12-09T12:38:02.517Z"
   },
   {
     "id": "cmt3cfv5y0009by601x2wb2oe",
@@ -2357,15 +2341,15 @@
     "slug": "hypervulkanswitch",
     "author": "@srmatdroid",
     "version": "3.2.1",
-    "installs": "576",
-    "downloadCount": 576,
+    "installs": "579",
+    "downloadCount": 579,
     "size": "0.73 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1787340592005-49824.webp",
     "url": "https://www.magiskmodule.com/hypervulkanswitch",
-    "updatedAt": "2026-12-08T11:36:04.560Z"
+    "updatedAt": "2026-12-09T11:32:47.955Z"
   },
   {
     "id": "cms0jkpiq000idir7h2tl3x9g",
@@ -2389,15 +2373,15 @@
     "slug": "smbootfx",
     "author": "@Shakil_WebDev",
     "version": "3.1.0",
-    "installs": "89",
-    "downloadCount": 89,
+    "installs": "90",
+    "downloadCount": 90,
     "size": "3.46 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/smbootfx-icon-1788714337457.webp",
     "url": "https://www.magiskmodule.com/smbootfx",
-    "updatedAt": "2026-12-08T04:16:51.970Z"
+    "updatedAt": "2026-12-09T12:44:33.015Z"
   },
   {
     "id": "cmtokesaz0003fbwlgbs0ogla",
@@ -2437,15 +2421,15 @@
     "slug": "bentoolsbetaproject",
     "author": "@benedictferrer1443sketch",
     "version": "1.1",
-    "installs": "100",
-    "downloadCount": 100,
+    "installs": "101",
+    "downloadCount": 101,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Ben Tools Beta Project is a systemless utility designed to enforce a conservative 120Hz display preference and improve interface responsiveness. It safely applies these refresh rates without permanently altering core Android system partitio",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788599157531-1000000550.webp",
     "url": "https://www.magiskmodule.com/bentoolsbetaproject",
-    "updatedAt": "2026-12-07T17:13:51.661Z"
+    "updatedAt": "2026-12-09T06:39:01.982Z"
   },
   {
     "id": "cmr7pa7u200tp144pu683y4fb",
@@ -2453,15 +2437,15 @@
     "slug": "hyper-dynamic-fps",
     "author": "@LIMITGAMING",
     "version": "5.0",
-    "installs": "766",
-    "downloadCount": 766,
+    "installs": "768",
+    "downloadCount": 768,
     "size": "0.50 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Anyone else noticed that sometimes your finger swipes and shoots at the exact moment the game freezes up for half a second? It's like your phone turns against you when you need it to perform the most. I bought the Hyper Dynamic FPS module a",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Hyper-Dynamic-Fps.webp",
     "url": "https://www.magiskmodule.com/hyper-dynamic-fps",
-    "updatedAt": "2026-12-08T07:33:38.113Z"
+    "updatedAt": "2026-12-09T09:55:50.448Z"
   },
   {
     "id": "cmtlf4icx001747j7u976cy8o",
@@ -2469,15 +2453,15 @@
     "slug": "np2-wifi-fix",
     "author": "@Shakil_WebDev",
     "version": "1.2",
-    "installs": "188",
-    "downloadCount": 188,
+    "installs": "190",
+    "downloadCount": 190,
     "size": "3.37 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/np2-wifi-fix.webp?v=1788434177793",
     "url": "https://www.magiskmodule.com/np2-wifi-fix",
-    "updatedAt": "2026-12-05T18:21:57.912Z"
+    "updatedAt": "2026-12-09T12:12:21.137Z"
   },
   {
     "id": "cmsjbaw8s002213pn05h3wx0e",
@@ -2501,15 +2485,15 @@
     "slug": "openeuicc-for-magisk",
     "author": "@Shakil_WebDev",
     "version": "3(802)-9a537a2",
-    "installs": "196",
-    "downloadCount": 196,
+    "installs": "198",
+    "downloadCount": 198,
     "size": "15.87 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "OpenEUICC for Magisk is an eSIM Local Profile Assistant (LPA) port that enables eSIM functionality on unsupported Android devices. By utilizing a physical removable eSIM card, it bridges the hardware gap, offering both full-fledged privileg",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/openeuicc.webp",
     "url": "https://www.magiskmodule.com/openeuicc-for-magisk",
-    "updatedAt": "2026-12-07T18:25:59.955Z"
+    "updatedAt": "2026-12-08T22:48:04.606Z"
   },
   {
     "id": "cmt5phbtm001v145n9omdv0s4",
@@ -2518,14 +2502,14 @@
     "author": "@Shakil_WebDev",
     "version": "6.5",
     "installs": "1.0k",
-    "downloadCount": 1028,
+    "downloadCount": 1032,
     "size": "3.10 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Network Enhancer is an Android root module designed to reduce network latency and stabilize data speeds. It adjusts kernel TCP congestion algorithms and dynamically manages system memory to prevent sudden ping spikes, packet loss, and jitte",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/networkenhancer.webp?v=1787483426120",
     "url": "https://www.magiskmodule.com/network-enhancer",
-    "updatedAt": "2026-12-08T12:59:44.908Z"
+    "updatedAt": "2026-12-08T20:58:22.104Z"
   },
   {
     "id": "cmtbuvpov0015qoweqf75sscv",
@@ -2533,15 +2517,15 @@
     "slug": "voltex-charging",
     "author": "@vennec",
     "version": "Latest",
-    "installs": "580",
-    "downloadCount": 580,
+    "installs": "583",
+    "downloadCount": 583,
     "size": "0.37 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1787855293902-VoltEx_Charging.webp",
     "url": "https://www.magiskmodule.com/voltex-charging",
-    "updatedAt": "2026-12-08T04:34:43.503Z"
+    "updatedAt": "2026-12-08T21:00:52.472Z"
   },
   {
     "id": "cmt4swwkb0015by6017auvv2j",
@@ -2550,14 +2534,14 @@
     "author": "@Shakil_WebDev",
     "version": "3.0.5",
     "installs": "1.0k",
-    "downloadCount": 1038,
+    "downloadCount": 1040,
     "size": "17.52 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Game Space Unleashed is a Magisk module designed for RedMagic smartphones. Powered by Zygisk and LSPlant, it bypasses official restrictions to force-enable hidden Game Space features, such as Super Resolution and Frame Interpolation, across",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gamespaceunleashed.webp?v=1787428727373",
     "url": "https://www.magiskmodule.com/gamespaceunleashed",
-    "updatedAt": "2026-12-08T11:50:16.832Z"
+    "updatedAt": "2026-12-08T20:25:05.451Z"
   },
   {
     "id": "cmsexqgj0004x3liz7h73h55v",
@@ -2629,15 +2613,15 @@
     "slug": "zeromount",
     "author": "@Shakil_WebDev",
     "version": "2.0.216-dev",
-    "installs": "211",
-    "downloadCount": 211,
+    "installs": "212",
+    "downloadCount": 212,
     "size": "42.34 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/zeromount.webp",
     "url": "https://www.magiskmodule.com/zeromount",
-    "updatedAt": "2026-12-01T20:37:40.664Z"
+    "updatedAt": "2026-12-08T16:14:02.348Z"
   },
   {
     "id": "cmt1g7ljg001lcm7y3bymyzod",
@@ -2661,15 +2645,15 @@
     "slug": "hide-navbar",
     "author": "@Shakil_WebDev",
     "version": "30.0",
-    "installs": "281",
-    "downloadCount": 281,
+    "installs": "287",
+    "downloadCount": 287,
     "size": "11.28 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "NavTweaks is a root-level Magisk module designed to modify the navigation bar on Android devices. It allows users to hide the default gesture pill or customize the navigation area, providing a true full-screen experience without relying on ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/hide-navbar.webp",
     "url": "https://www.magiskmodule.com/hide-navbar",
-    "updatedAt": "2026-12-08T11:20:44.024Z"
+    "updatedAt": "2026-12-08T23:30:45.057Z"
   },
   {
     "id": "cmt0912rh00198srqtx74bifq",
@@ -2677,15 +2661,15 @@
     "slug": "azenith-module",
     "author": "@Shakil_WebDev",
     "version": "AZenith-5.2",
-    "installs": "521",
-    "downloadCount": 521,
+    "installs": "522",
+    "downloadCount": 522,
     "size": "10.02 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "AZenith is an all-in-one system enhancement Magisk module for Android devices. It actively manages system resources, CPU frequencies, and background tasks to balance high-end gaming performance with daily battery efficiency and thermal stab",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/azenith.webp",
     "url": "https://www.magiskmodule.com/azenith-module",
-    "updatedAt": "2026-12-08T14:20:47.023Z"
+    "updatedAt": "2026-12-09T03:18:46.575Z"
   },
   {
     "id": "cmsz5ppy70007h8uxec94cobv",
@@ -2694,14 +2678,14 @@
     "author": "@Shakil_WebDev",
     "version": "Uperf-Game-Turbo-1.51",
     "installs": "1.7k",
-    "downloadCount": 1680,
+    "downloadCount": 1682,
     "size": "1.88 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Uperf Game Turbo is a root-level performance module designed to boost mobile gaming. It adjusts Android kernel parameters, graphic composer settings, and memory allocation to prevent frame drops, minimize touch latency, and maintain stable ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/uperf-game-turbo.webp",
     "url": "https://www.magiskmodule.com/uperf-game-turbo",
-    "updatedAt": "2026-12-08T14:14:13.618Z"
+    "updatedAt": "2026-12-08T21:55:57.236Z"
   },
   {
     "id": "cmsxevfir0006hq26ntnivbaa",
@@ -2709,15 +2693,15 @@
     "slug": "payload-dumper-rust",
     "author": "@Shakil_WebDev",
     "version": "payload-dumper-rust-v0.8.4",
-    "installs": "56",
-    "downloadCount": 56,
+    "installs": "57",
+    "downloadCount": 57,
     "size": "2.85 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/payload-dumper-rust.webp",
     "url": "https://www.magiskmodule.com/payload-dumper-rust",
-    "updatedAt": "2026-12-07T12:57:36.792Z"
+    "updatedAt": "2026-12-08T21:39:56.235Z"
   },
   {
     "id": "cmsuda1pu000158c8709q3ie2",
@@ -2741,15 +2725,15 @@
     "slug": "megatron-native",
     "author": "@MoccaMocci",
     "version": "3.2.3",
-    "installs": "248",
-    "downloadCount": 248,
+    "installs": "249",
+    "downloadCount": 249,
     "size": "10.13 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1786900416060-Megatron_Native.webp",
     "url": "https://www.magiskmodule.com/megatron-native",
-    "updatedAt": "2026-12-07T17:19:00.622Z"
+    "updatedAt": "2026-12-09T04:08:10.225Z"
   },
   {
     "id": "cmr7pa7mg00k9144pe21eh5v7",
@@ -2757,15 +2741,15 @@
     "slug": "battery-honey",
     "author": "@kaminarich",
     "version": "8.0",
-    "installs": "569",
-    "downloadCount": 569,
+    "installs": "571",
+    "downloadCount": 571,
     "size": "2.17MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Battery-Honey.webp",
     "url": "https://www.magiskmodule.com/battery-honey",
-    "updatedAt": "2026-12-08T14:34:36.779Z"
+    "updatedAt": "2026-12-09T02:05:37.539Z"
   },
   {
     "id": "cmsukrpnw000g58c81uu9dado",
@@ -2773,15 +2757,15 @@
     "slug": "smart-charge-pro",
     "author": "@user",
     "version": "1.0",
-    "installs": "358",
-    "downloadCount": 358,
+    "installs": "359",
+    "downloadCount": 359,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188904689.webp",
     "url": "https://www.magiskmodule.com/smart-charge-pro",
-    "updatedAt": "2026-12-07T18:04:25.367Z"
+    "updatedAt": "2026-12-09T01:17:24.195Z"
   },
   {
     "id": "cmsum25lq000m58c83ll7voxm",
@@ -2789,15 +2773,15 @@
     "slug": "gamers-extreme-x5",
     "author": "@Shakil_WebDev",
     "version": "Gamers",
-    "installs": "544",
-    "downloadCount": 544,
+    "installs": "545",
+    "downloadCount": 545,
     "size": "18.45 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Gamers Extreme is a root-level performance module designed for Android devices. It directly modifies CPU, GPU, and RAM behaviors to maintain stable frame rates during heavy gaming while reducing input lag and balancing power consumption acr",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gamers-extreme-x5.webp",
     "url": "https://www.magiskmodule.com/gamers-extreme-x5",
-    "updatedAt": "2026-12-08T13:02:08.528Z"
+    "updatedAt": "2026-12-08T16:14:50.249Z"
   },
   {
     "id": "cmstxlwr60008siu74gyq7fpc",
@@ -2864,36 +2848,20 @@
     "updatedAt": "2026-12-03T03:16:50.606Z"
   },
   {
-    "id": "cmsqoey3v000fobd4mvyg5jht",
-    "name": "Charging Optimization",
-    "slug": "charging-optimization",
-    "author": "@user244945",
-    "version": "14",
-    "installs": "272",
-    "downloadCount": 272,
-    "size": "0.44 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": null,
-    "url": "https://www.magiskmodule.com/charging-optimization",
-    "updatedAt": "2026-12-08T08:17:36.632Z"
-  },
-  {
     "id": "cmsnk93xb004lkirtr19yzxym",
     "name": "ProcessKill",
     "slug": "processkill",
     "author": "@Shakil_WebDev",
     "version": "0614",
-    "installs": "178",
-    "downloadCount": 178,
+    "installs": "179",
+    "downloadCount": 179,
     "size": "113.15 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "ProcessKill is a lightweight Shell daemon script for rooted Android devices that periodically scans and kills background processes. It uses memory thresholds, strict blacklists, and foreground protection to manage system resources without a",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/processkill.webp",
     "url": "https://www.magiskmodule.com/processkill",
-    "updatedAt": "2026-12-03T23:56:07.538Z"
+    "updatedAt": "2026-12-09T09:08:52.094Z"
   },
   {
     "id": "cmsmwbcyn0024kirthl7hjxn5",
@@ -2933,15 +2901,15 @@
     "slug": "coretaskoptimizer",
     "author": "@Shakil_WebDev",
     "version": "2.1.3",
-    "installs": "303",
-    "downloadCount": 303,
+    "installs": "304",
+    "downloadCount": 304,
     "size": "17.18 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/core-task-optimizer.webp",
     "url": "https://www.magiskmodule.com/coretaskoptimizer",
-    "updatedAt": "2026-12-04T17:45:26.738Z"
+    "updatedAt": "2026-12-08T21:10:04.051Z"
   },
   {
     "id": "cmsly81j7005ynmp28ywqq9l9",
@@ -2965,15 +2933,15 @@
     "slug": "kitsunping",
     "author": "@Shakil_WebDev",
     "version": "7.00",
-    "installs": "621",
-    "downloadCount": 621,
+    "installs": "627",
+    "downloadCount": 627,
     "size": "2.24 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Kitsunping is a rooted Android Magisk module designed to reduce gaming latency, fix lag spikes, and stabilize network connections. It runs entirely in the background, automatically adapting settings like TCP congestion control and DNS behav",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kitsunping.webp",
     "url": "https://www.magiskmodule.com/kitsunping",
-    "updatedAt": "2026-12-08T14:19:17.360Z"
+    "updatedAt": "2026-12-09T13:13:38.106Z"
   },
   {
     "id": "cmsjbatmu001y13pnn1mio30p",
@@ -2981,15 +2949,15 @@
     "slug": "audio-samplerate-changer",
     "author": "@Shakil_WebDev",
     "version": "1.1.10",
-    "installs": "222",
-    "downloadCount": 222,
+    "installs": "223",
+    "downloadCount": 223,
     "size": "43.52 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/audio-samplerate-changer.webp",
     "url": "https://www.magiskmodule.com/audio-samplerate-changer",
-    "updatedAt": "2026-12-08T09:17:44.197Z"
+    "updatedAt": "2026-12-08T19:12:45.067Z"
   },
   {
     "id": "cmrti6i5o0002v5jf4x08gdhy",
@@ -2997,15 +2965,15 @@
     "slug": "openfg-app",
     "author": "@Shakil_WebDev",
     "version": "1.2",
-    "installs": "392",
-    "downloadCount": 392,
+    "installs": "393",
+    "downloadCount": 393,
     "size": "720.85 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/openfg.webp",
     "url": "https://www.magiskmodule.com/openfg-app",
-    "updatedAt": "2026-12-07T10:23:04.568Z"
+    "updatedAt": "2026-12-08T21:47:46.991Z"
   },
   {
     "id": "cmr7pa78f003h144pm23k8c5k",
@@ -3014,14 +2982,14 @@
     "author": "@Oleg_Skalskiy",
     "version": "1.7",
     "installs": "3.4k",
-    "downloadCount": 3403,
+    "downloadCount": 3432,
     "size": "1.18 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Optimizing-Boosting-Wifi-.jpg",
     "url": "https://www.magiskmodule.com/optimizing-boosting-wifi",
-    "updatedAt": "2026-12-08T14:47:19.835Z"
+    "updatedAt": "2026-12-09T17:01:54.577Z"
   },
   {
     "id": "cmr7pa85i017l144pc3ky0yll",
@@ -3029,15 +2997,15 @@
     "slug": "beatrice-thermal-x",
     "author": "@Koneko_dev",
     "version": "1.0",
-    "installs": "450",
-    "downloadCount": 450,
+    "installs": "451",
+    "downloadCount": 451,
     "size": "262KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Beatrice-Thermal-X.webp",
     "url": "https://www.magiskmodule.com/beatrice-thermal-x",
-    "updatedAt": "2026-12-08T10:05:27.324Z"
+    "updatedAt": "2026-12-09T02:29:52.303Z"
   },
   {
     "id": "cmsicpzuk000l11nxhu04vxjs",
@@ -3062,14 +3030,14 @@
     "author": "@LIMITGAMINGRILL",
     "version": "6.0",
     "installs": "1.2k",
-    "downloadCount": 1159,
+    "downloadCount": 1165,
     "size": "7KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "The RAM PLUS++ Magisk module is a system-level utility designed to improve Android gaming performance. It manages background resources, adjusts CPU and GPU processing, and refines memory allocation to reduce frame drops and stabilize gamepl",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/RAM-PLUS.webp",
     "url": "https://www.magiskmodule.com/ram-plus",
-    "updatedAt": "2026-12-08T10:04:17.053Z"
+    "updatedAt": "2026-12-09T09:54:14.112Z"
   },
   {
     "id": "cmsfsku8x0005m5c1j88ulenq",
@@ -3078,14 +3046,14 @@
     "author": "@Shakil_WebDev",
     "version": "1.2.1",
     "installs": "1.4k",
-    "downloadCount": 1377,
+    "downloadCount": 1383,
     "size": "639.32 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "XTherm Pro is a root-level thermal controller module for Android devices that bypasses vendor thermal throttling limits. By disabling built-in temperature services like thermal-engine and thermal_hal , it prevents CPU and GPU frequency drop",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/xtherm.webp",
     "url": "https://www.magiskmodule.com/xtherm",
-    "updatedAt": "2026-12-08T14:05:37.597Z"
+    "updatedAt": "2026-12-09T08:06:35.078Z"
   },
   {
     "id": "cmsfr6f9x005o3lizzk3a70ls",
@@ -3093,15 +3061,15 @@
     "slug": "ram-optimizer",
     "author": "@dr.tit",
     "version": "1.0",
-    "installs": "635",
-    "downloadCount": 635,
+    "installs": "636",
+    "downloadCount": 636,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785914157500-RAM_Performance_Optimizer.webp",
     "url": "https://www.magiskmodule.com/ram-optimizer",
-    "updatedAt": "2026-12-07T16:25:55.915Z"
+    "updatedAt": "2026-12-09T07:03:17.913Z"
   },
   {
     "id": "cmr7pa7lx00jl144p9q1mfq2b",
@@ -3110,14 +3078,14 @@
     "author": "@dr.tit",
     "version": "1.0",
     "installs": "1.6k",
-    "downloadCount": 1609,
+    "downloadCount": 1614,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/GPU-Optimizer.webp",
     "url": "https://www.magiskmodule.com/gpu-optimizer",
-    "updatedAt": "2026-12-08T14:20:21.488Z"
+    "updatedAt": "2026-12-09T08:01:42.111Z"
   },
   {
     "id": "cmsewoa4000493lizcdree8db",
@@ -3125,15 +3093,15 @@
     "slug": "castor-thermal",
     "author": "@Sui水",
     "version": "2.0",
-    "installs": "251",
-    "downloadCount": 251,
+    "installs": "252",
+    "downloadCount": 252,
     "size": "0.55 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785862922521-castorbanner.webp",
     "url": "https://www.magiskmodule.com/castor-thermal",
-    "updatedAt": "2026-12-08T14:19:17.034Z"
+    "updatedAt": "2026-12-09T03:20:36.775Z"
   },
   {
     "id": "cmse3rej300153lizeqq4nhcv",
@@ -3157,31 +3125,15 @@
     "slug": "gps-optimization",
     "author": "@illumi",
     "version": "4.5",
-    "installs": "673",
-    "downloadCount": 673,
+    "installs": "675",
+    "downloadCount": 675,
     "size": "0.03 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/GPS-Optimization.webp",
     "url": "https://www.magiskmodule.com/gps-optimization",
-    "updatedAt": "2026-12-07T17:36:38.636Z"
-  },
-  {
-    "id": "cmsdaeng7000cdub60k3nemq4",
-    "name": "Dex2OAT Optimizer",
-    "slug": "dex2oat-optimizer",
-    "author": "@illumi",
-    "version": "6.6",
-    "installs": "393",
-    "downloadCount": 393,
-    "size": "0.09 MB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785765055511-Dex2OAT_Optimizer.webp",
-    "url": "https://www.magiskmodule.com/dex2oat-optimizer",
-    "updatedAt": "2026-12-08T12:26:46.844Z"
+    "updatedAt": "2026-12-08T23:20:56.838Z"
   },
   {
     "id": "cmqs76wkg00a7th8kg762fm9y",
@@ -3205,15 +3157,15 @@
     "slug": "brutal-busybox",
     "author": "@wahyu6070",
     "version": "1.38.0.1",
-    "installs": "571",
-    "downloadCount": 571,
+    "installs": "572",
+    "downloadCount": 572,
     "size": "4.81 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Brutal-Busybox.webp",
     "url": "https://www.magiskmodule.com/brutal-busybox",
-    "updatedAt": "2026-12-08T03:10:46.412Z"
+    "updatedAt": "2026-12-08T23:03:55.091Z"
   },
   {
     "id": "cmscs5zd7004r5uacent48463",
@@ -3221,15 +3173,15 @@
     "slug": "makosu",
     "author": "@Shakil_WebDev",
     "version": "4.1.9",
-    "installs": "65",
-    "downloadCount": 65,
+    "installs": "67",
+    "downloadCount": 67,
     "size": "12.22 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/makosu.webp",
     "url": "https://www.magiskmodule.com/makosu",
-    "updatedAt": "2026-12-07T11:44:16.304Z"
+    "updatedAt": "2026-12-09T03:03:19.358Z"
   },
   {
     "id": "cmscs5xli004n5uacpo3qc6f5",
@@ -3237,15 +3189,15 @@
     "slug": "ultrafont",
     "author": "@Shakil_WebDev",
     "version": "3.0.0",
-    "installs": "200",
-    "downloadCount": 200,
+    "installs": "203",
+    "downloadCount": 203,
     "size": "130.58 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/ultrafont.webp",
     "url": "https://www.magiskmodule.com/ultrafont",
-    "updatedAt": "2026-12-08T04:00:28.908Z"
+    "updatedAt": "2026-12-09T00:21:21.856Z"
   },
   {
     "id": "cmsc6q26b000hy6wtip5yqo9r",
@@ -3253,15 +3205,15 @@
     "slug": "overlayfs",
     "author": "@Shakil_WebDev",
     "version": "1.7.0",
-    "installs": "303",
-    "downloadCount": 303,
+    "installs": "304",
+    "downloadCount": 304,
     "size": "7.25 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/overlayfs.webp",
     "url": "https://www.magiskmodule.com/overlayfs",
-    "updatedAt": "2026-12-08T13:13:24.720Z"
+    "updatedAt": "2026-12-09T03:39:15.563Z"
   },
   {
     "id": "cmsc6q1h8000fy6wt7m4rmys0",
@@ -3269,15 +3221,15 @@
     "slug": "dual-speaker",
     "author": "@Shakil_WebDev",
     "version": "2.1",
-    "installs": "491",
-    "downloadCount": 491,
+    "installs": "492",
+    "downloadCount": 492,
     "size": "379.41 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Dual Speaker Mod is a Magisk module for Qualcomm Android devices that routes media audio to both the main speaker and earpiece simultaneously. It creates a stereo-like playback experience by dynamically enabling the earpiece codec path ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/dual-speaker-mod.webp",
     "url": "https://www.magiskmodule.com/dual-speaker",
-    "updatedAt": "2026-12-08T13:22:55.346Z"
+    "updatedAt": "2026-12-08T18:25:16.251Z"
   },
   {
     "id": "cmsc14his0001v5d03uh9hfum",
@@ -3301,15 +3253,15 @@
     "slug": "dns-accelerator",
     "author": "@illumi",
     "version": "4.5.0",
-    "installs": "523",
-    "downloadCount": 523,
+    "installs": "526",
+    "downloadCount": 526,
     "size": "0.05 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785586173748-DNS_Accelerator.webp",
     "url": "https://www.magiskmodule.com/dns-accelerator",
-    "updatedAt": "2026-12-08T10:42:32.870Z"
+    "updatedAt": "2026-12-08T22:52:56.092Z"
   },
   {
     "id": "cms8k26pq003gtyy7bevff9du",
@@ -3349,15 +3301,15 @@
     "slug": "speedcool-magisk-module",
     "author": "@Shakil_WebDev",
     "version": "2.4",
-    "installs": "442",
-    "downloadCount": 442,
+    "installs": "443",
+    "downloadCount": 443,
     "size": "16.06 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/speed-cool.webp",
     "url": "https://www.magiskmodule.com/speedcool-magisk-module",
-    "updatedAt": "2026-12-07T14:01:29.045Z"
+    "updatedAt": "2026-12-08T17:50:56.210Z"
   },
   {
     "id": "cms6fcxq2008n1394du2lelke",
@@ -3429,15 +3381,15 @@
     "slug": "termuxroot",
     "author": "@Shakil_WebDev",
     "version": ".1.0.22",
-    "installs": "396",
-    "downloadCount": 396,
+    "installs": "398",
+    "downloadCount": 398,
     "size": "306.28 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Termux Root is a Magisk module designed to integrate root access utilities directly into the Termux application. It temporarily modifies the Android /system/etc/mkshrc file to execute a custom C++ binary, allowing advanced users to launch c",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/termuxrootmods.webp",
     "url": "https://www.magiskmodule.com/termuxroot",
-    "updatedAt": "2026-12-08T14:18:01.781Z"
+    "updatedAt": "2026-12-08T20:21:11.743Z"
   },
   {
     "id": "cmrrznmr300408oql2xxcfmm8",
@@ -3509,15 +3461,15 @@
     "slug": "kelvin",
     "author": "@Shakil_WebDev",
     "version": "0.10.0",
-    "installs": "171",
-    "downloadCount": 171,
+    "installs": "172",
+    "downloadCount": 172,
     "size": "1.22 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kelvin.webp",
     "url": "https://www.magiskmodule.com/kelvin",
-    "updatedAt": "2026-12-08T05:54:00.813Z"
+    "updatedAt": "2026-12-08T18:57:13.535Z"
   },
   {
     "id": "cms3l529p000bfwiqegkqilxy",
@@ -3525,15 +3477,15 @@
     "slug": "rezygisk-2",
     "author": "@Shakil_WebDev",
     "version": "1.0.0",
-    "installs": "526",
-    "downloadCount": 526,
+    "installs": "528",
+    "downloadCount": 528,
     "size": "707.84 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/rezygisk.webp",
     "url": "https://www.magiskmodule.com/rezygisk-2",
-    "updatedAt": "2026-12-07T05:54:18.534Z"
+    "updatedAt": "2026-12-09T09:15:11.917Z"
   },
   {
     "id": "cms30h1j60015w60cl0kd4hnc",
@@ -3541,15 +3493,15 @@
     "slug": "project-megatron",
     "author": "@MoccaMocci",
     "version": "1.1.1.2",
-    "installs": "157",
-    "downloadCount": 157,
+    "installs": "160",
+    "downloadCount": 160,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Project Megatron is a performance enhancement module designed to force maximum CPU output by completely disabling system thermal limits. It prevents CPU throttling during high temperatures, ensuring consistent hardware performance during in",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785143709158-Project_Megatron.webp",
     "url": "https://www.magiskmodule.com/project-megatron",
-    "updatedAt": "2026-12-07T06:30:30.864Z"
+    "updatedAt": "2026-12-09T10:48:14.508Z"
   },
   {
     "id": "cms2tky4u000pxql36nkje8z6",
@@ -3605,15 +3557,15 @@
     "slug": "pixel-5g-toggle-fix-by-oxytocin",
     "author": "@Shakil_WebDev",
     "version": "4.0",
-    "installs": "207",
-    "downloadCount": 207,
+    "installs": "208",
+    "downloadCount": 208,
     "size": "5.90 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/pixel-5g-toggle-fix-by-oxytocin.webp",
     "url": "https://www.magiskmodule.com/pixel-5g-toggle-fix-by-oxytocin",
-    "updatedAt": "2026-12-05T22:45:23.489Z"
+    "updatedAt": "2026-12-09T07:13:55.965Z"
   },
   {
     "id": "cms0nv80h0003xbqpdphn5wyy",
@@ -3621,15 +3573,15 @@
     "slug": "ainur-silmaril",
     "author": "@Shakil_WebDev",
     "version": "20.13_beta",
-    "installs": "148",
-    "downloadCount": 148,
+    "installs": "149",
+    "downloadCount": 149,
     "size": "2.48 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/ainur_silmaril.webp",
     "url": "https://www.magiskmodule.com/ainur-silmaril",
-    "updatedAt": "2026-12-08T08:12:34.505Z"
+    "updatedAt": "2026-12-08T14:59:52.819Z"
   },
   {
     "id": "cms0jkshm000odir7cpj654wh",
@@ -3637,31 +3589,15 @@
     "slug": "hyper-charging-plus",
     "author": "@Shakil_WebDev",
     "version": "2.0-Beta",
-    "installs": "664",
-    "downloadCount": 664,
+    "installs": "667",
+    "downloadCount": 667,
     "size": "6.41 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/hyper-charging-plus.webp",
     "url": "https://www.magiskmodule.com/hyper-charging-plus",
-    "updatedAt": "2026-12-08T13:53:45.924Z"
-  },
-  {
-    "id": "cms0jkuwv000sdir7gihjeuun",
-    "name": "SwapBoost Pro",
-    "slug": "swapboost-pro",
-    "author": "@Shakil_WebDev",
-    "version": "1.1",
-    "installs": "289",
-    "downloadCount": 289,
-    "size": "3.19 KB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "SwapBoost Pro is an advanced Magisk module that improves Android memory management by prioritizing zRAM over standard disk-based swapfiles. This setup forces the system to use compressed RAM for background tasks, reducing lag and keeping mo",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/swapboost-pro.webp",
-    "url": "https://www.magiskmodule.com/swapboost-pro",
-    "updatedAt": "2026-12-07T06:31:29.100Z"
+    "updatedAt": "2026-12-09T04:00:09.775Z"
   },
   {
     "id": "cmrzr546g002v8g0pgywpb3th",
@@ -3674,7 +3610,7 @@
     "size": "17.62 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "The High Performance DAC module is a kernel-level tuning tool for Qualcomm-based Android devices. It interacts with existing sysfs parameters on WCD9xx audio codecs to disable aggressive power-saving measures, forcing the hardware into high",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/high_perf_dac.webp",
     "url": "https://www.magiskmodule.com/high-perf-dac",
     "updatedAt": "2026-12-07T13:29:34.660Z"
@@ -3685,15 +3621,15 @@
     "slug": "dragon-boost",
     "author": "@Shakil_WebDev",
     "version": "2.8",
-    "installs": "412",
-    "downloadCount": 412,
+    "installs": "413",
+    "downloadCount": 413,
     "size": "8.96 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/dragonboost.webp",
     "url": "https://www.magiskmodule.com/dragon-boost",
-    "updatedAt": "2026-12-08T10:17:30.350Z"
+    "updatedAt": "2026-12-08T15:29:00.826Z"
   },
   {
     "id": "cmrxyxl140017dcqc2ltnhnk6",
@@ -3701,15 +3637,15 @@
     "slug": "kpatch-next-module",
     "author": "@Shakil_WebDev",
     "version": "0.0.1",
-    "installs": "450",
-    "downloadCount": 450,
+    "installs": "451",
+    "downloadCount": 451,
     "size": "1017.59 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/kpatch-next.webp",
     "url": "https://www.magiskmodule.com/kpatch-next-module",
-    "updatedAt": "2026-12-08T10:43:54.374Z"
+    "updatedAt": "2026-12-09T16:40:02.686Z"
   },
   {
     "id": "cmrxf822m001ycfvpktb4odov",
@@ -3717,15 +3653,15 @@
     "slug": "game-enhancer",
     "author": "@Shakil_WebDev",
     "version": "3.0",
-    "installs": "438",
-    "downloadCount": 438,
+    "installs": "441",
+    "downloadCount": 441,
     "size": "649.58 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/game-enhancer.webp",
     "url": "https://www.magiskmodule.com/game-enhancer",
-    "updatedAt": "2026-12-08T04:05:40.153Z"
+    "updatedAt": "2026-12-09T12:09:00.500Z"
   },
   {
     "id": "cmrxf8985002ecfvptnvztib8",
@@ -3733,15 +3669,15 @@
     "slug": "spencursoroverlay",
     "author": "@Shakil_WebDev",
     "version": "1.0.13",
-    "installs": "44",
-    "downloadCount": 44,
+    "installs": "45",
+    "downloadCount": 45,
     "size": "21.42 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/spen-cursor-overlay.webp",
     "url": "https://www.magiskmodule.com/spencursoroverlay",
-    "updatedAt": "2026-12-08T12:19:28.438Z"
+    "updatedAt": "2026-12-09T07:07:13.049Z"
   },
   {
     "id": "cmrxf89sg002gcfvproxcmkzb",
@@ -3765,15 +3701,15 @@
     "slug": "chargemate-magisk-module",
     "author": "@Shakil_WebDev",
     "version": "3.1",
-    "installs": "82",
-    "downloadCount": 82,
+    "installs": "85",
+    "downloadCount": 85,
     "size": "3.94 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/chargemate-magisk-module.webp",
     "url": "https://www.magiskmodule.com/chargemate-magisk-module",
-    "updatedAt": "2026-12-08T13:32:29.276Z"
+    "updatedAt": "2026-12-09T12:02:29.737Z"
   },
   {
     "id": "cmrrznnd700428oqlsccmafqu",
@@ -3781,15 +3717,15 @@
     "slug": "refresh-thermal-lock",
     "author": "@Shakil_WebDev",
     "version": "1.0.0",
-    "installs": "589",
-    "downloadCount": 589,
+    "installs": "591",
+    "downloadCount": 591,
     "size": "1.40 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/refresh_thermal_lock.webp",
     "url": "https://www.magiskmodule.com/refresh-thermal-lock",
-    "updatedAt": "2026-12-08T04:01:28.412Z"
+    "updatedAt": "2026-12-09T08:01:28.977Z"
   },
   {
     "id": "cmrqhhle7000l8oqlcsc9ud6i",
@@ -3813,15 +3749,15 @@
     "slug": "fastcharge-next",
     "author": "@Shakil_WebDev",
     "version": "2.0.2",
-    "installs": "703",
-    "downloadCount": 703,
+    "installs": "706",
+    "downloadCount": 706,
     "size": "20.16 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/fastcharge-next.webp",
     "url": "https://www.magiskmodule.com/fastcharge-next",
-    "updatedAt": "2026-12-08T10:29:27.697Z"
+    "updatedAt": "2026-12-09T14:20:40.417Z"
   },
   {
     "id": "cmrntx568000rz38vn1c8l7g7",
@@ -3829,15 +3765,15 @@
     "slug": "tcp-optimiser-module",
     "author": "@Shakil_WebDev",
     "version": "2.5",
-    "installs": "567",
-    "downloadCount": 567,
+    "installs": "570",
+    "downloadCount": 570,
     "size": "386.76 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/tcp-optimiser-module.webp",
     "url": "https://www.magiskmodule.com/tcp-optimiser-module",
-    "updatedAt": "2026-12-07T23:06:23.278Z"
+    "updatedAt": "2026-12-09T05:52:43.878Z"
   },
   {
     "id": "cmrmb9ht8001x8jx3golb2rff",
@@ -3861,15 +3797,15 @@
     "slug": "bootanimationloader",
     "author": "@fiks",
     "version": "1.0.1",
-    "installs": "579",
-    "downloadCount": 579,
+    "installs": "581",
+    "downloadCount": 581,
     "size": "0.04 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "Systemless boot animation installer with a WebUI dashboard for Magisk, KernelSU, and APatch. Features - Install custom bootanimation.zip files systemlessly - WebUI dashboard with Material You design - Built-in file browser — no root file ma",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188694141.webp",
     "url": "https://www.magiskmodule.com/bootanimationloader",
-    "updatedAt": "2026-12-08T10:29:20.786Z"
+    "updatedAt": "2026-12-09T16:18:17.191Z"
   },
   {
     "id": "cmrl1qr1f000e8bk7e57lycg5",
@@ -3878,14 +3814,14 @@
     "author": "@HiraethDev",
     "version": "v1.0",
     "installs": "1.2k",
-    "downloadCount": 1161,
+    "downloadCount": 1178,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1784057450559-Proyek_Baru_18__4E10292_.webp",
     "url": "https://www.magiskmodule.com/cpu-lock-v1-0",
-    "updatedAt": "2026-12-08T13:19:11.501Z"
+    "updatedAt": "2026-12-09T15:50:35.717Z"
   },
   {
     "id": "cmrkgvly30004npyre0ktld7x",
@@ -3893,15 +3829,15 @@
     "slug": "kernelsu-wifi-country-code",
     "author": "@Shakil_WebDev",
     "version": "3.0",
-    "installs": "279",
-    "downloadCount": 279,
+    "installs": "280",
+    "downloadCount": 280,
     "size": "12.78 KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The KernelSU WiFi Country Code module forces an Android device's WiFi region to bypass local network restrictions. It grants access to blocked 5GHz, 6GHz (WiFi 6E/7), and DFS channels. Users can easily manage 140 country codes through a bui",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188799326.webp",
     "url": "https://www.magiskmodule.com/kernelsu-wifi-country-code",
-    "updatedAt": "2026-12-07T14:33:04.648Z"
+    "updatedAt": "2026-12-09T03:45:54.408Z"
   },
   {
     "id": "cmrfklx2v0007q57o9ku5trgo",
@@ -3941,15 +3877,15 @@
     "slug": "rendering-skia-performance",
     "author": "@LIMITGAMINGRILL",
     "version": "v5.0",
-    "installs": "456",
-    "downloadCount": 456,
+    "installs": "461",
+    "downloadCount": 461,
     "size": "17KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Rendering-Skia.webp",
     "url": "https://www.magiskmodule.com/rendering-skia-performance",
-    "updatedAt": "2026-12-08T05:55:52.027Z"
+    "updatedAt": "2026-12-09T05:37:27.823Z"
   },
   {
     "id": "cmr9gpswy000fjca4acv41sct",
@@ -3974,14 +3910,14 @@
     "author": "@Hari Prabhu",
     "version": "Latest",
     "installs": "1.7k",
-    "downloadCount": 1681,
+    "downloadCount": 1709,
     "size": "27.2MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Everlasting.webp",
     "url": "https://www.magiskmodule.com/everlasting-android-tweak",
-    "updatedAt": "2026-12-08T14:40:50.555Z"
+    "updatedAt": "2026-12-09T15:48:48.402Z"
   },
   {
     "id": "cmr7pa85n017r144pzgasg80g",
@@ -3989,15 +3925,15 @@
     "slug": "bettys-tweaks",
     "author": "@Koneko_dev",
     "version": "3.0",
-    "installs": "337",
-    "downloadCount": 337,
+    "installs": "340",
+    "downloadCount": 340,
     "size": "572KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Bettys-Tweaks.webp",
     "url": "https://www.magiskmodule.com/bettys-tweaks",
-    "updatedAt": "2026-12-08T10:07:28.782Z"
+    "updatedAt": "2026-12-09T01:51:52.561Z"
   },
   {
     "id": "cmr7pa85l017p144pvwcbo5m2",
@@ -4021,15 +3957,15 @@
     "slug": "kurotweak",
     "author": "@Java_nih_deks",
     "version": "1.0",
-    "installs": "130",
-    "downloadCount": 130,
+    "installs": "131",
+    "downloadCount": 131,
     "size": "152KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "If your device stutters when switching from normal usage to heavy gaming, default Android resource management is usually the culprit. I recently started testing the KuroTweak AxManager Plugin to see if its dynamic tweaking actually fixes th",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/KuroTweak.webp",
     "url": "https://www.magiskmodule.com/kurotweak",
-    "updatedAt": "2026-12-07T17:19:00.609Z"
+    "updatedAt": "2026-12-09T05:24:17.719Z"
   },
   {
     "id": "cmr7pa85c017d144pd00yxiup",
@@ -4053,15 +3989,15 @@
     "slug": "mio-haimiya",
     "author": "@TerX Official",
     "version": "2.5",
-    "installs": "388",
-    "downloadCount": 388,
+    "installs": "390",
+    "downloadCount": 390,
     "size": "1.38MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Mio-Haimiya.webp",
     "url": "https://www.magiskmodule.com/mio-haimiya",
-    "updatedAt": "2026-12-08T12:54:15.958Z"
+    "updatedAt": "2026-12-08T19:42:58.545Z"
   },
   {
     "id": "cmr7pa84f016l144pmxrit8li",
@@ -4101,15 +4037,15 @@
     "slug": "atmosphere-fern-ui",
     "author": "@TerX Official",
     "version": "11.0",
-    "installs": "155",
-    "downloadCount": 155,
+    "installs": "159",
+    "downloadCount": 159,
     "size": "6.4MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Atmosphere-Fern-UI.webp",
     "url": "https://www.magiskmodule.com/atmosphere-fern-ui",
-    "updatedAt": "2026-12-08T10:08:14.953Z"
+    "updatedAt": "2026-12-09T01:53:58.574Z"
   },
   {
     "id": "cmr7pa83n015v144psn7fdrcc",
@@ -4133,15 +4069,15 @@
     "slug": "resolution-changer",
     "author": "@aetherdev22",
     "version": "2.4",
-    "installs": "545",
-    "downloadCount": 545,
+    "installs": "557",
+    "downloadCount": 557,
     "size": "364KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Let’s be real – there are some times when your screen is just completely sucking up battery life or when you’re trying to play a more resource-intensive game and it feels sluggish. Tweaking Android devices is one of my specialities and redu",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Resolution-Changer.webp",
     "url": "https://www.magiskmodule.com/resolution-changer",
-    "updatedAt": "2026-12-08T07:40:14.837Z"
+    "updatedAt": "2026-12-08T22:55:26.123Z"
   },
   {
     "id": "cmr7pa82k014p144ppzfxa58p",
@@ -4149,15 +4085,15 @@
     "slug": "krytex",
     "author": "@vennec",
     "version": "v3.0",
-    "installs": "470",
-    "downloadCount": 470,
+    "installs": "471",
+    "downloadCount": 471,
     "size": "311KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "How to Use? - Ensure Root Access : The first prerequisite is having root access. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and locate the geted file. - Confirm the",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Krytex.webp",
     "url": "https://www.magiskmodule.com/krytex",
-    "updatedAt": "2026-12-07T17:19:00.577Z"
+    "updatedAt": "2026-12-09T00:17:45.202Z"
   },
   {
     "id": "cmr7pa82g014j144pqou9b6c7",
@@ -4165,15 +4101,15 @@
     "slug": "ultra-performance-booster",
     "author": "@SuperChrisss",
     "version": "2.1",
-    "installs": "575",
-    "downloadCount": 575,
+    "installs": "576",
+    "downloadCount": 576,
     "size": "38KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Ultra-Performance-Booster.webp",
     "url": "https://www.magiskmodule.com/ultra-performance-booster",
-    "updatedAt": "2026-12-08T14:19:48.458Z"
+    "updatedAt": "2026-12-09T05:37:36.331Z"
   },
   {
     "id": "cmr7pa82d014f144prxl1sdem",
@@ -4197,15 +4133,15 @@
     "slug": "mtk-camera-enhancer",
     "author": "@vennec",
     "version": "Final",
-    "installs": "615",
-    "downloadCount": 615,
+    "installs": "618",
+    "downloadCount": 618,
     "size": "49KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Has Mediatek ever turned one of your selfies into a very over-smooth painting like this? Android tock camera is not perfact for camera. I’ve been using a MTK Camera Enhancer for a very long time and in general it works very well, even for a",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/MTK-Camera-Enhancer.webp",
     "url": "https://www.magiskmodule.com/mtk-camera-enhancer",
-    "updatedAt": "2026-12-08T07:52:05.755Z"
+    "updatedAt": "2026-12-09T05:54:08.657Z"
   },
   {
     "id": "cmr7pa8270147144prqu5vt22",
@@ -4229,15 +4165,15 @@
     "slug": "hyper-engine-7",
     "author": "@M.Joker",
     "version": "1.0",
-    "installs": "366",
-    "downloadCount": 366,
+    "installs": "367",
+    "downloadCount": 367,
     "size": "233KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "How to Use Root Users? - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and loc",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Hyper-Engine-7.webp",
     "url": "https://www.magiskmodule.com/hyper-engine-7",
-    "updatedAt": "2026-12-08T07:15:14.388Z"
+    "updatedAt": "2026-12-08T17:51:20.020Z"
   },
   {
     "id": "cmr7pa81w013t144pkw4uvkoa",
@@ -4261,15 +4197,15 @@
     "slug": "hypervulkan-switcher",
     "author": "@srmatdroid",
     "version": "2.0",
-    "installs": "217",
-    "downloadCount": 217,
+    "installs": "218",
+    "downloadCount": 218,
     "size": "23KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "We have released a major update to the groundbreaking HyperVulkan module, now at v2.0. While traditional modifications often hardcode the device into a higher specification permanently, HyperVulkan v2.0 takes performance optimization to a n",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/HyperVulkan-Switcher.webp",
     "url": "https://www.magiskmodule.com/hypervulkan-switcher",
-    "updatedAt": "2026-12-08T03:47:44.095Z"
+    "updatedAt": "2026-12-08T16:27:33.212Z"
   },
   {
     "id": "cmr7pa81l013f144pbb52eqf9",
@@ -4325,15 +4261,15 @@
     "slug": "display-universal-magisk-module",
     "author": "@daxd11",
     "version": "1.0",
-    "installs": "579",
-    "downloadCount": 579,
+    "installs": "583",
+    "downloadCount": 583,
     "size": "4KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Display.webp",
     "url": "https://www.magiskmodule.com/display-universal-magisk-module",
-    "updatedAt": "2026-12-08T14:36:15.494Z"
+    "updatedAt": "2026-12-08T23:33:52.613Z"
   },
   {
     "id": "cmr7pa80s012d144pkjg62k8w",
@@ -4342,14 +4278,14 @@
     "author": "@Ylarod",
     "version": "3.3.1",
     "installs": "3.3k",
-    "downloadCount": 3256,
+    "downloadCount": 3258,
     "size": "8.37MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/koWSU.png",
     "url": "https://www.magiskmodule.com/kowsu-manager",
-    "updatedAt": "2026-12-08T13:27:07.941Z"
+    "updatedAt": "2026-12-08T20:26:08.887Z"
   },
   {
     "id": "cmr7pa80e011z144pf2mclqnm",
@@ -4357,15 +4293,15 @@
     "slug": "an-attempt-to-enhance-android-audio",
     "author": "@Kanagawa Yamada",
     "version": "v1.0",
-    "installs": "284",
-    "downloadCount": 284,
+    "installs": "285",
+    "downloadCount": 285,
     "size": "1.54MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Stock Android audio quality can really be quite bad. You buy a nice, supposedly high-end Android phone, fire up some music on your favorite streaming service and it sounds completely terrible. We have all done it; fiddled endlessly about in",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Enhance-Android-Audio.webp",
     "url": "https://www.magiskmodule.com/an-attempt-to-enhance-android-audio",
-    "updatedAt": "2026-12-08T14:36:21.801Z"
+    "updatedAt": "2026-12-08T19:07:46.970Z"
   },
   {
     "id": "cmr7pa80d011x144ptvrviqll",
@@ -4421,15 +4357,15 @@
     "slug": "battery-saver-2",
     "author": "@Java_nih_deks",
     "version": "v2.0",
-    "installs": "376",
-    "downloadCount": 376,
+    "installs": "377",
+    "downloadCount": 377,
     "size": "65KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Step-by-Step Installation: - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Battery-Saver.webp",
     "url": "https://www.magiskmodule.com/battery-saver-2",
-    "updatedAt": "2026-12-08T14:02:36.441Z"
+    "updatedAt": "2026-12-08T19:40:02.300Z"
   },
   {
     "id": "cmr7pa7vb00vf144pbpj3ybcy",
@@ -4437,15 +4373,15 @@
     "slug": "vulkan-render-ultra",
     "author": "@EgoPrjkt",
     "version": "v1.0",
-    "installs": "263",
-    "downloadCount": 263,
+    "installs": "264",
+    "downloadCount": 264,
     "size": "2KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Step-by-Step Installation: - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Vulkan-Render-Ultra.webp",
     "url": "https://www.magiskmodule.com/vulkan-render-ultra",
-    "updatedAt": "2026-12-08T12:18:04.517Z"
+    "updatedAt": "2026-12-08T15:37:23.087Z"
   },
   {
     "id": "cmr7pa7v700v9144pp9hvwfp8",
@@ -4453,15 +4389,15 @@
     "slug": "mediatek-ai-engine",
     "author": "@Jestoni Cenabre",
     "version": "0.0.0.13",
-    "installs": "206",
-    "downloadCount": 206,
+    "installs": "207",
+    "downloadCount": 207,
     "size": "966KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/MediaTek-AI-Engine.webp",
     "url": "https://www.magiskmodule.com/mediatek-ai-engine",
-    "updatedAt": "2026-12-08T13:22:18.744Z"
+    "updatedAt": "2026-12-08T15:10:51.834Z"
   },
   {
     "id": "cmr7pa7v000uz144p0smfjioe",
@@ -4469,15 +4405,15 @@
     "slug": "adaptive-refreshrate",
     "author": "@Yuuta27 - Evaa",
     "version": "v1.0",
-    "installs": "417",
-    "downloadCount": 417,
+    "installs": "418",
+    "downloadCount": 418,
     "size": "7KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Adaptive-RefreshRate.webp",
     "url": "https://www.magiskmodule.com/adaptive-refreshrate",
-    "updatedAt": "2026-12-08T06:52:35.969Z"
+    "updatedAt": "2026-12-08T15:27:41.430Z"
   },
   {
     "id": "cmr7pa7us00up144pssizd2ne",
@@ -4485,15 +4421,15 @@
     "slug": "internet-faster",
     "author": "@Maestro Frenlin Lekatompessy",
     "version": "Final",
-    "installs": "737",
-    "downloadCount": 737,
+    "installs": "741",
+    "downloadCount": 741,
     "size": "9.9KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Step-by-Step Installation: - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Internet-Faster.webp",
     "url": "https://www.magiskmodule.com/internet-faster",
-    "updatedAt": "2026-12-08T11:54:29.797Z"
+    "updatedAt": "2026-12-08T22:13:12.234Z"
   },
   {
     "id": "cmr7pa7ui00ub144p1c5n12mi",
@@ -4501,15 +4437,15 @@
     "slug": "netoptimizer-godmode",
     "author": "@PONA",
     "version": "v1.0",
-    "installs": "213",
-    "downloadCount": 213,
+    "installs": "214",
+    "downloadCount": 214,
     "size": "2KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Step-by-Step Installation: - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/NetOptimizer-GodMode.webp",
     "url": "https://www.magiskmodule.com/netoptimizer-godmode",
-    "updatedAt": "2026-12-08T07:49:10.809Z"
+    "updatedAt": "2026-12-08T22:24:11.188Z"
   },
   {
     "id": "cmr7pa7ss00s9144p2fnhrkwr",
@@ -4517,15 +4453,15 @@
     "slug": "ksu-webui",
     "author": "@5ec1cff",
     "version": "v1.0-48",
-    "installs": "728",
-    "downloadCount": 728,
+    "installs": "731",
+    "downloadCount": 731,
     "size": "1.25MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Let’s be honest. Managing root modules on your phone is so frustrating. You’re bouncing around play stores, wack sites and having to side load everything. Can’t you just have access to whatever you need at a moment’s notice? Switching betwe",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/KSU-WebUI.webp",
     "url": "https://www.magiskmodule.com/ksu-webui",
-    "updatedAt": "2026-12-08T09:40:07.662Z"
+    "updatedAt": "2026-12-08T19:35:22.965Z"
   },
   {
     "id": "cmr7pa7s700rh144pqaeirmka",
@@ -4533,15 +4469,15 @@
     "slug": "mtk-opt",
     "author": "@DaveeeJohn",
     "version": "v2.0",
-    "installs": "348",
-    "downloadCount": 348,
+    "installs": "349",
+    "downloadCount": 349,
     "size": "6KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "MTK-OPT MTK-OPT is a Magisk module designed for rooted Android devices powered by MediaTek chipsets. It optimizes system and chipset parameters to reduce frame drops during gaming, speed up application loading, and deliver a smoother overal",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Mediatek-Optimization.webp",
     "url": "https://www.magiskmodule.com/mtk-opt",
-    "updatedAt": "2026-12-08T14:12:46.198Z"
+    "updatedAt": "2026-12-08T17:17:35.452Z"
   },
   {
     "id": "cmr7pa7rn00qr144pgnvf9tjx",
@@ -4549,15 +4485,15 @@
     "slug": "project-raco",
     "author": "@Kanagawa Yamada",
     "version": "v7.0",
-    "installs": "701",
-    "downloadCount": 701,
+    "installs": "702",
+    "downloadCount": 702,
     "size": "30.4MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Sometimes it feels like our smartphones just don’t get us. It slows down for no reason at all when we want to play the latest game, it overheats for the most menial of tasks, and it takes an age to charge up. All of this often has us loadin",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Project-RACO.webp",
     "url": "https://www.magiskmodule.com/project-raco",
-    "updatedAt": "2026-12-08T14:36:54.950Z"
+    "updatedAt": "2026-12-08T16:02:13.298Z"
   },
   {
     "id": "cmr7pa7r300q1144pdbdsbii3",
@@ -4597,15 +4533,15 @@
     "slug": "cachesuke-auto-clear-cache",
     "author": "@kaminarich",
     "version": "v1.6",
-    "installs": "620",
-    "downloadCount": 620,
+    "installs": "621",
+    "downloadCount": 621,
     "size": "381KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Cachesuke.webp",
     "url": "https://www.magiskmodule.com/cachesuke-auto-clear-cache",
-    "updatedAt": "2026-12-08T11:24:32.939Z"
+    "updatedAt": "2026-12-08T16:35:16.796Z"
   },
   {
     "id": "cmr7pa7ph00o5144p3p6nmpjc",
@@ -4613,15 +4549,15 @@
     "slug": "game-boost",
     "author": "@𝗠𝗘𝗢𝗪𝗻𝗮",
     "version": "v2.0",
-    "installs": "464",
-    "downloadCount": 464,
+    "installs": "465",
+    "downloadCount": 465,
     "size": "52KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Step-by-Step Installation: - Ensure Root Access : The first prerequisite is having root access via a custom recovery. - Install via Magisk Manager : Open the Magisk Manager. - Tap on the “Modules” section. - Click “Install from Storage” and",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Game-Boost.webp",
     "url": "https://www.magiskmodule.com/game-boost",
-    "updatedAt": "2026-12-08T09:59:18.680Z"
+    "updatedAt": "2026-12-08T15:54:59.096Z"
   },
   {
     "id": "cmr7pa7pg00o3144p9tseulcl",
@@ -4629,15 +4565,15 @@
     "slug": "super-gaming-performance-magisk-module",
     "author": "@xbravll",
     "version": "Final",
-    "installs": "678",
-    "downloadCount": 678,
+    "installs": "684",
+    "downloadCount": 684,
     "size": "24KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Stock software limits MediaTek chips with aggressive thermal throttling. This holds back their power. The Super Gaming Performance Magisk Module for MTK changes this. It's not just a tweak; it's a deep system overhaul. Think of it as adding",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Gaming-Performance.webp",
     "url": "https://www.magiskmodule.com/super-gaming-performance-magisk-module",
-    "updatedAt": "2026-12-08T10:59:00.823Z"
+    "updatedAt": "2026-12-08T21:45:41.230Z"
   },
   {
     "id": "cmr7pa7o100mb144pkjp9jezm",
@@ -4646,14 +4582,14 @@
     "author": "@HuskyDG",
     "version": "v30.6",
     "installs": "2.1k",
-    "downloadCount": 2141,
+    "downloadCount": 2143,
     "size": "19MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Kitsune Mask Managing root access on Android requires a careful balance between customization and everyday system stability. Kitsune Mask (originally known as Magisk Delta), developed by HuskyDG , is an open-source fork of official Magisk d",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Magisk_-kitsune.webp",
     "url": "https://www.magiskmodule.com/kitsune",
-    "updatedAt": "2026-12-08T07:36:06.312Z"
+    "updatedAt": "2026-12-08T21:09:14.646Z"
   },
   {
     "id": "cmr7pa7nv00m3144p1h96qmmf",
@@ -4661,15 +4597,15 @@
     "slug": "sf-saturation-boost",
     "author": "@RiProG",
     "version": "v2.0",
-    "installs": "488",
-    "downloadCount": 488,
+    "installs": "489",
+    "downloadCount": 489,
     "size": "123KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "This module makes your screen's colors more vibrant and clear. It turns an ordinary screen into one that looks like an AMOLED. It also helps with smoother visuals, less eye strain, and lets you change colors to your liking. In this guide, w",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Saturation-Boost.webp",
     "url": "https://www.magiskmodule.com/sf-saturation-boost",
-    "updatedAt": "2026-12-08T04:44:50.578Z"
+    "updatedAt": "2026-12-08T23:48:23.556Z"
   },
   {
     "id": "cmr7pa7n500l5144p2o9p0xnt",
@@ -4709,15 +4645,15 @@
     "slug": "mediatek-performance",
     "author": "@rexxOpenSourc",
     "version": "Final",
-    "installs": "297",
-    "downloadCount": 297,
+    "installs": "299",
+    "downloadCount": 299,
     "size": "7.3KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Mediatek-Performance.webp",
     "url": "https://www.magiskmodule.com/mediatek-performance",
-    "updatedAt": "2026-12-08T05:30:09.468Z"
+    "updatedAt": "2026-12-08T19:34:40.405Z"
   },
   {
     "id": "cmr7pa7mw00kt144ppjtx4hu1",
@@ -4725,15 +4661,15 @@
     "slug": "antibloat-aosp",
     "author": "@𝗠𝗘𝗢𝗪𝗻𝗮",
     "version": "v4.0",
-    "installs": "144",
-    "downloadCount": 144,
+    "installs": "145",
+    "downloadCount": 145,
     "size": "52KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "This module removes bloatware, to make your Android more streamlined and faster. Getting the best out of your phone. Features & Benefits One-Tap Bloatware Disabler Unlike with other firmware, you don’t have to go hunting through options to ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/AntiBloat-AOSP.webp",
     "url": "https://www.magiskmodule.com/antibloat-aosp",
-    "updatedAt": "2026-12-07T19:22:05.699Z"
+    "updatedAt": "2026-12-08T18:40:37.342Z"
   },
   {
     "id": "cmr7pa7mr00kn144pl15mciec",
@@ -4741,15 +4677,15 @@
     "slug": "wifi-bonding",
     "author": "@simonsmh",
     "version": "18.0",
-    "installs": "478",
-    "downloadCount": 478,
+    "installs": "479",
+    "downloadCount": 479,
     "size": "44",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Imagine duct-taping two garden hoses together to blast away a stubborn mud puddle. That’s essentially what this Magisk module does—but for WiFi. Designed for rooted devices, it bonds (combines) multiple WiFi connections (like 2.4GHz + 5GHz,",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Wifi-Bonding.webp",
     "url": "https://www.magiskmodule.com/wifi-bonding",
-    "updatedAt": "2026-12-08T12:22:47.851Z"
+    "updatedAt": "2026-12-08T16:22:09.561Z"
   },
   {
     "id": "cmr7pa7mp00kl144pxboilqua",
@@ -4773,15 +4709,15 @@
     "slug": "gspyro",
     "author": "@pocox3magisk",
     "version": "Final",
-    "installs": "240",
-    "downloadCount": 240,
+    "installs": "241",
+    "downloadCount": 241,
     "size": "10KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "You're in the middle of a Free Fire game, but your screen looks dull. Or maybe watching Stranger Things on Netflix isn't as exciting because of your display. I've been there, feeling stuck by hardware limits. That's when I found the GSpyro ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/GSpyro-Magisk.webp",
     "url": "https://www.magiskmodule.com/gspyro",
-    "updatedAt": "2026-12-08T00:11:34.797Z"
+    "updatedAt": "2026-12-08T16:33:46.776Z"
   },
   {
     "id": "cmr7pa7me00k7144p9uvwzwz3",
@@ -4790,30 +4726,14 @@
     "author": "@kaminarich",
     "version": "v7.2",
     "installs": "2.4k",
-    "downloadCount": 2420,
+    "downloadCount": 2432,
     "size": "178KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Another-Smooth-UI.webp",
     "url": "https://www.magiskmodule.com/another-smooth-ui",
-    "updatedAt": "2026-12-08T14:48:16.547Z"
-  },
-  {
-    "id": "cmr7pa7m600jx144pacnnt4ka",
-    "name": "Qualcomm Performance",
-    "slug": "qualcomm-performance",
-    "author": "@xbravll",
-    "version": "Final",
-    "installs": "434",
-    "downloadCount": 434,
-    "size": "24KB",
-    "category": "Root Modules",
-    "categorySlug": "root-modules",
-    "summary": "Ever feel like your Snapdragon phone should be faster? I used my Snapdragon 888 daily and it would stutter in heavy games. It would also throttle hard after just 10 minutes. The thermal management was too cautious, holding back the CPU & GP",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Qualcomm-Performance.webp",
-    "url": "https://www.magiskmodule.com/qualcomm-performance",
-    "updatedAt": "2026-12-08T06:53:04.538Z"
+    "updatedAt": "2026-12-08T23:48:17.786Z"
   },
   {
     "id": "cmr7pa7lw00jj144p3x5mkcou",
@@ -4821,15 +4741,15 @@
     "slug": "ultra-zero-latency",
     "author": "@SECRET.PROJECT",
     "version": "v1.0",
-    "installs": "387",
-    "downloadCount": 387,
+    "installs": "391",
+    "downloadCount": 391,
     "size": "3KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
-    "summary": "",
+    "summary": "Your phone's default settings prioritize battery and background tasks, not winning your Ranked match. That tiny processing delay for notifications or system checks? It adds up fast when milliseconds decide victory. Stock Android just isn't ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Ultra-Zero-Latency.webp",
     "url": "https://www.magiskmodule.com/ultra-zero-latency",
-    "updatedAt": "2026-12-08T10:54:37.539Z"
+    "updatedAt": "2026-12-09T12:02:34.048Z"
   },
   {
     "id": "cmr7pa7lt00jf144p1ctci50u",
@@ -4837,15 +4757,15 @@
     "slug": "quietkill",
     "author": "@𝗠𝗘𝗢𝗪𝗻",
     "version": "v5.0",
-    "installs": "107",
-    "downloadCount": 107,
+    "installs": "108",
+    "downloadCount": 108,
     "size": "36KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/QuietKill.webp",
     "url": "https://www.magiskmodule.com/quietkill",
-    "updatedAt": "2026-12-07T17:19:00.466Z"
+    "updatedAt": "2026-12-09T01:43:54.726Z"
   },
   {
     "id": "cmr7pa7lf00j1144pq04em055",
@@ -4853,15 +4773,15 @@
     "slug": "vulkan-opt",
     "author": "@kaminarich_here",
     "version": "v2.0",
-    "installs": "336",
-    "downloadCount": 336,
+    "installs": "337",
+    "downloadCount": 337,
     "size": "70KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/vulkan-opt.webp",
     "url": "https://www.magiskmodule.com/vulkan-opt",
-    "updatedAt": "2026-12-08T10:22:50.337Z"
+    "updatedAt": "2026-12-09T16:42:17.564Z"
   },
   {
     "id": "cmr7pa7kh00hr144pxii97fuz",
@@ -4869,15 +4789,15 @@
     "slug": "bastion-battery",
     "author": "@Kanagawa Yamada",
     "version": "v6.0",
-    "installs": "368",
-    "downloadCount": 368,
+    "installs": "369",
+    "downloadCount": 369,
     "size": "3.9KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Bastion-Battery.webp",
     "url": "https://www.magiskmodule.com/bastion-battery",
-    "updatedAt": "2026-12-08T11:36:22.639Z"
+    "updatedAt": "2026-12-09T02:17:22.199Z"
   },
   {
     "id": "cmr7pa7jz00h3144pn63t97ai",
@@ -4902,14 +4822,14 @@
     "author": "@DimAkbr29",
     "version": "v5.0",
     "installs": "1.0k",
-    "downloadCount": 1021,
+    "downloadCount": 1049,
     "size": "5KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Mobile Legends Stabilizer is a root-level performance module designed to eliminate stutter and frame drops during matches. It adjusts kernel parameters, CPU and GPU clock speeds, and touch response profiles to maintain steady frame rate",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Mobile-Legends-Stabilizer.webp",
     "url": "https://www.magiskmodule.com/mobile-legends-stabilizer",
-    "updatedAt": "2026-12-08T14:34:20.540Z"
+    "updatedAt": "2026-12-09T17:08:29.737Z"
   },
   {
     "id": "cmr7pa7gi00cz144p3rmdgc4s",
@@ -4917,15 +4837,15 @@
     "slug": "lag-fix-gaming-tweaks",
     "author": "",
     "version": "v8.3",
-    "installs": "835",
-    "downloadCount": 835,
+    "installs": "849",
+    "downloadCount": 849,
     "size": "13KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188330917.webp",
     "url": "https://www.magiskmodule.com/lag-fix-gaming-tweaks",
-    "updatedAt": "2026-12-08T14:33:01.273Z"
+    "updatedAt": "2026-12-09T15:08:04.321Z"
   },
   {
     "id": "cmr7pa7gf00cv144pcc2y7g8g",
@@ -4933,15 +4853,15 @@
     "slug": "sound-unleashed",
     "author": "@Demonitty",
     "version": "v7.0",
-    "installs": "384",
-    "downloadCount": 384,
+    "installs": "390",
+    "downloadCount": 390,
     "size": "76KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Sound-Unleashed-Module.webp",
     "url": "https://www.magiskmodule.com/sound-unleashed",
-    "updatedAt": "2026-12-08T09:03:34.861Z"
+    "updatedAt": "2026-12-09T04:57:22.632Z"
   },
   {
     "id": "cmr7pa7gc00cr144pdkjedrlb",
@@ -4949,15 +4869,15 @@
     "slug": "mic-fix",
     "author": "@reiryuki",
     "version": "Final",
-    "installs": "404",
-    "downloadCount": 404,
+    "installs": "407",
+    "downloadCount": 407,
     "size": "621KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188388268.webp",
     "url": "https://www.magiskmodule.com/mic-fix",
-    "updatedAt": "2026-12-08T13:45:56.374Z"
+    "updatedAt": "2026-12-09T05:50:37.863Z"
   },
   {
     "id": "cmr7pa7g700cl144pyj2j5qns",
@@ -4965,15 +4885,15 @@
     "slug": "faster-fingerprint-unlocker",
     "author": "",
     "version": "Final",
-    "installs": "422",
-    "downloadCount": 422,
+    "installs": "424",
+    "downloadCount": 424,
     "size": "4KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Faster-Fingerprint.png",
     "url": "https://www.magiskmodule.com/faster-fingerprint-unlocker",
-    "updatedAt": "2026-12-08T14:09:36.674Z"
+    "updatedAt": "2026-12-09T16:31:18.946Z"
   },
   {
     "id": "cmr7pa7fx00c9144pglsz9m0w",
@@ -4981,15 +4901,15 @@
     "slug": "kill-background-apps",
     "author": "",
     "version": "Final",
-    "installs": "247",
-    "downloadCount": 247,
+    "installs": "252",
+    "downloadCount": 252,
     "size": "7KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Kill-Background-Apps-Magisk.webp",
     "url": "https://www.magiskmodule.com/kill-background-apps",
-    "updatedAt": "2026-12-08T12:01:34.590Z"
+    "updatedAt": "2026-12-09T16:39:38.296Z"
   },
   {
     "id": "cmr7pa7fv00c7144p5nirlaud",
@@ -5013,15 +4933,15 @@
     "slug": "celestial-thermal",
     "author": "@Kzuyoo",
     "version": "v1.5",
-    "installs": "367",
-    "downloadCount": 367,
+    "installs": "368",
+    "downloadCount": 368,
     "size": "256KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Celestial-Thermal-magisk.webp",
     "url": "https://www.magiskmodule.com/celestial-thermal",
-    "updatedAt": "2026-12-08T10:27:03.114Z"
+    "updatedAt": "2026-12-08T14:52:34.094Z"
   },
   {
     "id": "cmr7pa7fi00br144pxeo6zndt",
@@ -5029,15 +4949,15 @@
     "slug": "universal-performance-gaming",
     "author": "@lieudahbelajar",
     "version": "v3.7",
-    "installs": "651",
-    "downloadCount": 651,
+    "installs": "655",
+    "downloadCount": 655,
     "size": "5.92KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Universal-Performance-Gaming-Magisk-Module.webp",
     "url": "https://www.magiskmodule.com/universal-performance-gaming",
-    "updatedAt": "2026-12-08T14:40:40.328Z"
+    "updatedAt": "2026-12-08T19:37:38.613Z"
   },
   {
     "id": "cmr7pa7f600bf144p1xskfl0k",
@@ -5045,15 +4965,15 @@
     "slug": "sound-bass-quality",
     "author": "@blacksky",
     "version": "v5.7.2",
-    "installs": "450",
-    "downloadCount": 450,
+    "installs": "451",
+    "downloadCount": 451,
     "size": "11.9MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Sound-Enhancement.webp",
     "url": "https://www.magiskmodule.com/sound-bass-quality",
-    "updatedAt": "2026-12-08T11:11:56.891Z"
+    "updatedAt": "2026-12-08T16:49:56.356Z"
   },
   {
     "id": "cmr7pa7f300bb144prkl4hsr1",
@@ -5062,14 +4982,14 @@
     "author": "@magiskalpha",
     "version": "v30.7",
     "installs": "1.4k",
-    "downloadCount": 1369,
+    "downloadCount": 1373,
     "size": "11.4MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Magisk Alpha is an experimental, bleeding-edge fork of the official Magisk rooting tool. It grants systemless superuser access while implementing the newest code commits, security fixes, and advanced root-cloaking mechanisms to bypass stric",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Magisk-Alpha.webp",
     "url": "https://www.magiskmodule.com/magisk-alpha",
-    "updatedAt": "2026-12-08T13:45:28.552Z"
+    "updatedAt": "2026-12-08T21:42:57.886Z"
   },
   {
     "id": "cmr7pa7es00ax144py093plsq",
@@ -5077,15 +4997,15 @@
     "slug": "hdr-extreme",
     "author": "",
     "version": "v5.0",
-    "installs": "495",
-    "downloadCount": 495,
+    "installs": "498",
+    "downloadCount": 498,
     "size": "21KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/HDR-Extreme-Magisk.png",
     "url": "https://www.magiskmodule.com/hdr-extreme",
-    "updatedAt": "2026-12-08T12:08:11.258Z"
+    "updatedAt": "2026-12-08T16:45:22.597Z"
   },
   {
     "id": "cmr7pa7em00ap144pml04zhvk",
@@ -5125,15 +5045,15 @@
     "slug": "fps-gen2",
     "author": "@LIMITGAMINGREAL",
     "version": "v7.0",
-    "installs": "784",
-    "downloadCount": 784,
+    "installs": "790",
+    "downloadCount": 790,
     "size": "9KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/FPS-GEN2.webp",
     "url": "https://www.magiskmodule.com/fps-gen2",
-    "updatedAt": "2026-12-08T14:37:17.984Z"
+    "updatedAt": "2026-12-08T20:44:17.261Z"
   },
   {
     "id": "cmr7pa7co0089144p4u1uo15j",
@@ -5141,15 +5061,15 @@
     "slug": "qcom-smooth-ui",
     "author": "@rakarmp",
     "version": "1.0",
-    "installs": "447",
-    "downloadCount": 447,
+    "installs": "451",
+    "downloadCount": 451,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Qcom-Smooth-Ui.png",
     "url": "https://www.magiskmodule.com/qcom-smooth-ui",
-    "updatedAt": "2026-12-08T07:32:14.394Z"
+    "updatedAt": "2026-12-08T18:34:12.419Z"
   },
   {
     "id": "cmr7pa7cg007z144p9phi8dfw",
@@ -5157,15 +5077,15 @@
     "slug": "4k-ultra-graphic-enhanced",
     "author": "@shakilxt",
     "version": "1.0",
-    "installs": "858",
-    "downloadCount": 858,
+    "installs": "863",
+    "downloadCount": 863,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188170543.webp",
     "url": "https://www.magiskmodule.com/4k-ultra-graphic-enhanced",
-    "updatedAt": "2026-12-08T14:45:39.503Z"
+    "updatedAt": "2026-12-08T23:27:19.497Z"
   },
   {
     "id": "cmr7pa7c9007r144p5l8vtl3a",
@@ -5174,14 +5094,14 @@
     "author": "@fatalcoder524",
     "version": "1.0",
     "installs": "3.3k",
-    "downloadCount": 3315,
+    "downloadCount": 3320,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Optimizer-Network-TCP-Congestion.png",
     "url": "https://www.magiskmodule.com/optimizer-network-tcp-congestion",
-    "updatedAt": "2026-12-08T12:33:21.781Z"
+    "updatedAt": "2026-12-08T22:15:06.511Z"
   },
   {
     "id": "cmr7pa7bx007b144pswvn59y2",
@@ -5189,15 +5109,15 @@
     "slug": "vpn-to-hotspot",
     "author": "@Mygod",
     "version": "1.0",
-    "installs": "615",
-    "downloadCount": 615,
+    "installs": "616",
+    "downloadCount": 616,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The VPN to Hotspot Magisk Module is a system-level network routing utility that enables your Android device to share its active Virtual Private Network (VPN) connection through the mobile hotspot. This allows connected devices—such as lapto",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/VPN-To-Hotspot.png",
     "url": "https://www.magiskmodule.com/vpn-to-hotspot",
-    "updatedAt": "2026-12-08T10:45:37.963Z"
+    "updatedAt": "2026-12-08T20:44:56.354Z"
   },
   {
     "id": "cmr7pa7b7006h144pd8hw868e",
@@ -5205,15 +5125,15 @@
     "slug": "better-network-lte",
     "author": "@Unknown",
     "version": "1.0",
-    "installs": "681",
-    "downloadCount": 681,
+    "installs": "683",
+    "downloadCount": 683,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792188070688.webp",
     "url": "https://www.magiskmodule.com/better-network-lte",
-    "updatedAt": "2026-12-08T07:24:30.752Z"
+    "updatedAt": "2026-12-08T15:57:29.981Z"
   },
   {
     "id": "cmr7pa7b3006b144p3hlfxqbz",
@@ -5221,15 +5141,15 @@
     "slug": "reduce-heat",
     "author": "@Unknown",
     "version": "Final",
-    "installs": "567",
-    "downloadCount": 567,
+    "installs": "572",
+    "downloadCount": 572,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Reduce-Heat.png",
     "url": "https://www.magiskmodule.com/reduce-heat",
-    "updatedAt": "2026-12-08T11:29:03.711Z"
+    "updatedAt": "2026-12-08T15:29:50.891Z"
   },
   {
     "id": "cmr7pa7b10069144pal75ed2k",
@@ -5237,15 +5157,15 @@
     "slug": "smooth-gui-2",
     "author": "@Unknown",
     "version": "1.0",
-    "installs": "970",
-    "downloadCount": 970,
+    "installs": "988",
+    "downloadCount": 988,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Smooth GUI Magisk Module is a system modification tool designed to improve the responsiveness and visual transitions of Android devices. It refactors core code and tweaks the SystemUI to make the overall interface feel lighter and run f",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Enhance-Android-UI-UX-with-Smooth-GUI-Magisk-Module.png",
     "url": "https://www.magiskmodule.com/smooth-gui-2",
-    "updatedAt": "2026-12-08T14:37:12.389Z"
+    "updatedAt": "2026-12-08T22:26:10.251Z"
   },
   {
     "id": "cmr7pa7au005z144pencj581t",
@@ -5253,15 +5173,15 @@
     "slug": "strp-x-genv",
     "author": "",
     "version": "1.0",
-    "installs": "328",
-    "downloadCount": 328,
+    "installs": "329",
+    "downloadCount": 329,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "STRP (System Tweaks and Resource Packs) x GenV is a Magisk module designed to boost Android device functionality, customize the user interface, and optimize system performance. It provides advanced tools and resources for personalizing the ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792187716287.webp",
     "url": "https://www.magiskmodule.com/strp-x-genv",
-    "updatedAt": "2026-12-08T08:40:24.231Z"
+    "updatedAt": "2026-12-08T18:02:30.024Z"
   },
   {
     "id": "cmr7pa7an005r144p7hz26c1p",
@@ -5285,15 +5205,15 @@
     "slug": "nfs-injector",
     "author": "@Unknown",
     "version": "Latest",
-    "installs": "518",
-    "downloadCount": 518,
+    "installs": "519",
+    "downloadCount": 519,
     "size": "2MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "NFS Injector is a systemless Magisk module that dynamically reconfigures Android's kernel and RAM management. By calculating the best parameters for battery efficiency and peak gaming performance, it improves system standby time while elimi",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/software-icon-1792187331435.webp",
     "url": "https://www.magiskmodule.com/nfs-injector",
-    "updatedAt": "2026-12-08T05:26:47.349Z"
+    "updatedAt": "2026-12-08T15:33:13.118Z"
   },
   {
     "id": "cmr7pa796003z144p7t95qg4q",
@@ -5317,15 +5237,15 @@
     "slug": "fps-booster-pro",
     "author": "@Unknown",
     "version": "1.0",
-    "installs": "564",
-    "downloadCount": 564,
+    "installs": "568",
+    "downloadCount": 568,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/fps-booster.webp",
     "url": "https://www.magiskmodule.com/fps-booster-pro",
-    "updatedAt": "2026-12-08T12:04:39.798Z"
+    "updatedAt": "2026-12-08T19:07:35.593Z"
   },
   {
     "id": "cmr7pa77k002x144p5v80l40b",
@@ -5333,15 +5253,15 @@
     "slug": "volume-booster",
     "author": "@Unknown",
     "version": "1.0",
-    "installs": "915",
-    "downloadCount": 915,
+    "installs": "921",
+    "downloadCount": 921,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Volume Booster Magisk Module increases system audio output beyond standard manufacturer decibel limits across rooted Android devices. It modifies hardware gain levels within system audio configuration files without altering system parti",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Volume-Booster.png",
     "url": "https://www.magiskmodule.com/volume-booster",
-    "updatedAt": "2026-12-08T09:37:04.047Z"
+    "updatedAt": "2026-12-08T22:27:53.436Z"
   },
   {
     "id": "cmr7pa77c002n144pburxuk44",
@@ -5365,15 +5285,15 @@
     "slug": "skiagl",
     "author": "",
     "version": "1.0",
-    "installs": "245",
-    "downloadCount": 245,
+    "installs": "248",
+    "downloadCount": 248,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/SkiaGL.webp",
     "url": "https://www.magiskmodule.com/skiagl",
-    "updatedAt": "2026-12-07T17:19:00.412Z"
+    "updatedAt": "2026-12-08T21:29:44.548Z"
   },
   {
     "id": "cmr7pa76y0023144pk91rrd51",
@@ -5381,15 +5301,15 @@
     "slug": "ram-booster",
     "author": "@Unknown",
     "version": "1.0",
-    "installs": "504",
-    "downloadCount": 504,
+    "installs": "506",
+    "downloadCount": 506,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Ram Booster is a systemless Magisk module designed to manage Android's Random Access Memory by actively monitoring system resources in real-time. It automatically identifies and shuts down memory-heavy background applications, freeing up ha",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Ram-Booster.webp",
     "url": "https://www.magiskmodule.com/ram-booster",
-    "updatedAt": "2026-12-08T05:31:38.472Z"
+    "updatedAt": "2026-12-08T22:21:07.850Z"
   },
   {
     "id": "cmr7pa76x0021144p5fi0jhhs",
@@ -5397,15 +5317,15 @@
     "slug": "game-lag-killer",
     "author": "",
     "version": "Latest",
-    "installs": "568",
-    "downloadCount": 568,
+    "installs": "572",
+    "downloadCount": 572,
     "size": "Just KB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "The Game Lag Killer Magisk Module is a system-level utility designed to reduce thermal throttling and stabilize frame rates on rooted Android devices. It actively tweaks CPU governors and memory management protocols to prioritize foreground",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Game-lag-killer.webp",
     "url": "https://www.magiskmodule.com/game-lag-killer",
-    "updatedAt": "2026-12-08T14:33:18.032Z"
+    "updatedAt": "2026-12-08T18:05:58.418Z"
   },
   {
     "id": "cmr7pa76o001t144p1vroqitw",
@@ -5414,14 +5334,14 @@
     "author": "@Keinta15",
     "version": "1.0",
     "installs": "1.3k",
-    "downloadCount": 1299,
+    "downloadCount": 1303,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Bootloop-Protector.webp",
     "url": "https://www.magiskmodule.com/magisk-bootloop-protector",
-    "updatedAt": "2026-12-08T13:42:47.453Z"
+    "updatedAt": "2026-12-08T20:59:24.083Z"
   },
   {
     "id": "cmr7pa75z000x144pauudyanv",
@@ -5429,15 +5349,15 @@
     "slug": "seamless-tweaks",
     "author": "",
     "version": "1.0",
-    "installs": "557",
-    "downloadCount": 557,
+    "installs": "559",
+    "downloadCount": 559,
     "size": "Unknown",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Smooth-Tweaks.webp",
     "url": "https://www.magiskmodule.com/seamless-tweaks",
-    "updatedAt": "2026-12-08T10:33:10.348Z"
+    "updatedAt": "2026-12-08T18:00:45.305Z"
   },
   {
     "id": "cmr7pa75w000t144phq4dnsuw",
@@ -5510,14 +5430,14 @@
     "author": "@trhieuhoc",
     "version": "4.2",
     "installs": "2.1k",
-    "downloadCount": 2072,
+    "downloadCount": 2074,
     "size": "0.06 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1781964489597-1000002762.webp",
     "url": "https://www.magiskmodule.com/cpu-and-gpu-performance-by-ben",
-    "updatedAt": "2026-12-08T14:38:08.278Z"
+    "updatedAt": "2026-12-08T20:04:14.140Z"
   },
   {
     "id": "cmqjapfny006cth8khl31u5qv",
@@ -5557,15 +5477,15 @@
     "slug": "iphone-touch",
     "author": "@officialomor",
     "version": "2.0",
-    "installs": "967",
-    "downloadCount": 967,
+    "installs": "974",
+    "downloadCount": 974,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/iphone-touch.webp",
     "url": "https://www.magiskmodule.com/iphone-touch",
-    "updatedAt": "2026-12-08T14:24:01.862Z"
+    "updatedAt": "2026-12-08T21:29:23.761Z"
   },
   {
     "id": "cmqc3kjkh004lth8km4u3e7ix",
@@ -5574,14 +5494,14 @@
     "author": "@sriramkumar0037",
     "version": "V1",
     "installs": "1.1k",
-    "downloadCount": 1123,
+    "downloadCount": 1127,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "This module reduces touch response latency and completely removes gyroscope delay on the POCO F7. It bind-mounts a custom sensor configuration file to unlock the maximum 960Hz hardware polling rate. It also overrides system window propertie",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1781339542246-1607.webp",
     "url": "https://www.magiskmodule.com/snapdragon-touch-overdrive",
-    "updatedAt": "2026-12-08T14:22:03.595Z"
+    "updatedAt": "2026-12-08T16:20:01.293Z"
   },
   {
     "id": "cmqby1lt5004ath8kos9hub89",
@@ -5589,15 +5509,15 @@
     "slug": "anioptimizer-2",
     "author": "@mrk",
     "version": "V6.1",
-    "installs": "225",
-    "downloadCount": 225,
+    "installs": "226",
+    "downloadCount": 226,
     "size": "6.34 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AniOptimizer is a systemless performance module that automatically detects running games to manage hardware behavior. It pins threads to big cores, locks the GPU frequency, prevents thermal throttling, and predicts frame drops before they h",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1781330260590-18638.webp",
     "url": "https://www.magiskmodule.com/anioptimizer-2",
-    "updatedAt": "2026-12-08T00:16:15.825Z"
+    "updatedAt": "2026-12-08T14:38:43.269Z"
   },
   {
     "id": "cmpuasd0h001hgdv2tfpjblpb",
@@ -5605,15 +5525,15 @@
     "slug": "all-in-one-fixed-v7",
     "author": "@PRIME-MONIR",
     "version": "7.0.4",
-    "installs": "935",
-    "downloadCount": 935,
+    "installs": "940",
+    "downloadCount": 940,
     "size": "0.03 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1780263273140-1780260279124.webp",
     "url": "https://www.magiskmodule.com/all-in-one-fixed-v7",
-    "updatedAt": "2026-12-08T07:04:50.286Z"
+    "updatedAt": "2026-12-08T16:46:59.937Z"
   },
   {
     "id": "cmppzidfy000ngdv2yes9ls3v",
@@ -5621,15 +5541,15 @@
     "slug": "power-saving",
     "author": "@PRIME-MONIR",
     "version": "1.0.0",
-    "installs": "522",
-    "downloadCount": 522,
+    "installs": "523",
+    "downloadCount": 523,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1780002466677-Screenshot_20260529-030733.webp",
     "url": "https://www.magiskmodule.com/power-saving",
-    "updatedAt": "2026-12-07T05:15:48.371Z"
+    "updatedAt": "2026-12-08T15:26:14.365Z"
   },
   {
     "id": "cmottdt71001uyy2bvnqrydsy",
@@ -5653,15 +5573,15 @@
     "slug": "project-mach",
     "author": "@Rafael_System",
     "version": "1.1",
-    "installs": "780",
-    "downloadCount": 780,
+    "installs": "781",
+    "downloadCount": 781,
     "size": "2.23 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Project Mach is a root performance module for Android that optimizes CPU, GPU and system resources through a kernel-level tweak engine. It includes MachAI, an intelligent system that automatically detects when you open a game, activates the",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1777952072018-14619.webp",
     "url": "https://www.magiskmodule.com/project-mach",
-    "updatedAt": "2026-12-08T10:26:21.938Z"
+    "updatedAt": "2026-12-08T16:47:42.148Z"
   },
   {
     "id": "cmouk2lxx0027yy2bmom4ovp3",
@@ -5669,15 +5589,15 @@
     "slug": "limitbreak-by-tart",
     "author": "@tart",
     "version": "3",
-    "installs": "480",
-    "downloadCount": 480,
+    "installs": "481",
+    "downloadCount": 481,
     "size": "0.00 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1778102085488-LimitBreak_Thumbnail.webp",
     "url": "https://www.magiskmodule.com/limitbreak-by-tart",
-    "updatedAt": "2026-12-08T11:43:29.205Z"
+    "updatedAt": "2026-12-08T15:30:10.027Z"
   },
   {
     "id": "cmopcpvsp000cwdxv0jvxixqs",
@@ -5685,15 +5605,15 @@
     "slug": "contrast-screen-module",
     "author": "@Irfan",
     "version": "1.0",
-    "installs": "331",
-    "downloadCount": 331,
+    "installs": "334",
+    "downloadCount": 334,
     "size": "0.01 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "Display Calibration is a module that implements various features such as Enhance Color Saturation, Disable VSYNC & DynamicRange for universal Android devices. Support & Requirements Android Version: Android 11 and above. Root Requirement: M",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1777787403524-1000002540.webp",
     "url": "https://www.magiskmodule.com/contrast-screen-module",
-    "updatedAt": "2026-12-08T06:53:56.293Z"
+    "updatedAt": "2026-12-08T23:32:06.286Z"
   },
   {
     "id": "cmomno58n0007110zcw8wgldz",
@@ -5701,15 +5621,15 @@
     "slug": "screen-tweaks-display",
     "author": "@m1cxyz",
     "version": "1.0",
-    "installs": "796",
-    "downloadCount": 796,
+    "installs": "798",
+    "downloadCount": 798,
     "size": "0.97 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "AutoRefreshRate is a very small Magisk module that detects the highest refresh rate your phone supports, and locks your refresh rate at that value, even when in battery saver, power saving mode, or switching between screen densities. This m",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1777624399707-Banner.webp",
     "url": "https://www.magiskmodule.com/screen-tweaks-display",
-    "updatedAt": "2026-12-08T14:27:55.069Z"
+    "updatedAt": "2026-12-08T14:45:51.070Z"
   },
   {
     "id": "cmolh3kj7000i17bg0g8rjs6u",
@@ -5717,15 +5637,15 @@
     "slug": "kaela-enhancement",
     "author": "@m1cxyz",
     "version": "2.0",
-    "installs": "592",
-    "downloadCount": 592,
+    "installs": "594",
+    "downloadCount": 594,
     "size": "11.52 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1777552895806-Banner.webp",
     "url": "https://www.magiskmodule.com/kaela-enhancement",
-    "updatedAt": "2026-12-08T09:47:05.574Z"
+    "updatedAt": "2026-12-08T16:49:09.415Z"
   },
   {
     "id": "cmolgyufe000f17bgsg3w7cb5",
@@ -5734,14 +5654,94 @@
     "author": "@m1cxyz",
     "version": "2.0",
     "installs": "2.1k",
-    "downloadCount": 2116,
+    "downloadCount": 2124,
     "size": "2.05 MB",
     "category": "Root Modules",
     "categorySlug": "root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1777552675317-banner.webp",
     "url": "https://www.magiskmodule.com/touch-input-engine",
-    "updatedAt": "2026-12-08T10:32:13.884Z"
+    "updatedAt": "2026-12-08T23:28:08.103Z"
+  },
+  {
+    "id": "cmt2kaf2w00042oog9s8kp7n3",
+    "name": "FIRERPA",
+    "slug": "lamda",
+    "author": "@Shakil_WebDev",
+    "version": "10.15",
+    "installs": "173",
+    "downloadCount": 173,
+    "size": "281.54 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/lamda.webp?v=1787293309662",
+    "url": "https://www.magiskmodule.com/lamda",
+    "updatedAt": "2026-12-07T18:12:10.984Z"
+  },
+  {
+    "id": "cmrrz3rej002q8oql83gr04ou",
+    "name": "NetProxy",
+    "slug": "netproxy-magisk",
+    "author": "@Shakil_WebDev",
+    "version": "8.7.4",
+    "installs": "493",
+    "downloadCount": 493,
+    "size": "26.78 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/netproxy-magisk.webp",
+    "url": "https://www.magiskmodule.com/netproxy-magisk",
+    "updatedAt": "2026-12-07T15:23:12.407Z"
+  },
+  {
+    "id": "cmsqoey3v000fobd4mvyg5jht",
+    "name": "Charging Optimization",
+    "slug": "charging-optimization",
+    "author": "@user244945",
+    "version": "14",
+    "installs": "272",
+    "downloadCount": 272,
+    "size": "0.44 MB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "",
+    "thumbnail": null,
+    "url": "https://www.magiskmodule.com/charging-optimization",
+    "updatedAt": "2026-12-08T08:17:36.632Z"
+  },
+  {
+    "id": "cms0jkuwv000sdir7gihjeuun",
+    "name": "SwapBoost Pro",
+    "slug": "swapboost-pro",
+    "author": "@Shakil_WebDev",
+    "version": "1.1",
+    "installs": "289",
+    "downloadCount": 289,
+    "size": "3.19 KB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "SwapBoost Pro is an advanced Magisk module that improves Android memory management by prioritizing zRAM over standard disk-based swapfiles. This setup forces the system to use compressed RAM for background tasks, reducing lag and keeping mo",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/swapboost-pro.webp",
+    "url": "https://www.magiskmodule.com/swapboost-pro",
+    "updatedAt": "2026-12-07T06:31:29.100Z"
+  },
+  {
+    "id": "cmr7pa7m600jx144pacnnt4ka",
+    "name": "Qualcomm Performance",
+    "slug": "qualcomm-performance",
+    "author": "@xbravll",
+    "version": "Final",
+    "installs": "434",
+    "downloadCount": 434,
+    "size": "24KB",
+    "category": "Root Modules",
+    "categorySlug": "root-modules",
+    "summary": "Ever feel like your Snapdragon phone should be faster? I used my Snapdragon 888 daily and it would stutter in heavy games. It would also throttle hard after just 10 minutes. The thermal management was too cautious, holding back the CPU & GP",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/Qualcomm-Performance.webp",
+    "url": "https://www.magiskmodule.com/qualcomm-performance",
+    "updatedAt": "2026-12-08T06:53:04.538Z"
   },
   {
     "id": "cmt1qgs9d00378srqq5x8q0o5",
@@ -6000,20 +6000,36 @@
     "updatedAt": "2026-12-06T08:46:14.673Z"
   },
   {
+    "id": "cmx9ree720023za8wfuiou8ky",
+    "name": "Bloat Hunter",
+    "slug": "bloat-hunter",
+    "author": "@moolockax",
+    "version": "1.0",
+    "installs": "0",
+    "downloadCount": 0,
+    "size": "1.10 MB",
+    "category": "Non Root Modules",
+    "categorySlug": "non-root-modules",
+    "summary": "Bloat Hunter is a device-aware non-root Android debloater for SunProt and AxManager. Styled like a game, it scans, analyzes, disables, and removes bloatware via Shizuku and Wireless ADB with full restore and history, requiring no root acces",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796435643992-image_511f7a9d-1.webp",
+    "url": "https://www.magiskmodule.com/bloat-hunter",
+    "updatedAt": "2026-12-09T07:56:35.495Z"
+  },
+  {
     "id": "cmxbhsjq00033za8wn6us4stb",
     "name": "Light Vortex Core",
     "slug": "light-vortex-core",
     "author": "@lightkrusher",
     "version": "1.0",
-    "installs": "258",
-    "downloadCount": 258,
-    "size": "824.07 KB",
+    "installs": "338",
+    "downloadCount": 338,
+    "size": "0.80 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "LIGHT VORTEX CORE is a non-root Android gaming and system optimization plugin built to stabilize frame pacing, improve touch responsiveness, and manage background memory efficiently. Operating without modifying system partitions, it provide",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796540440534-download.webp",
     "url": "https://www.magiskmodule.com/light-vortex-core",
-    "updatedAt": "2026-12-08T14:06:12.126Z"
+    "updatedAt": "2026-12-09T07:56:54.436Z"
   },
   {
     "id": "cmx3hhefi000pbabkm5zakj49",
@@ -6021,15 +6037,15 @@
     "slug": "nino-frame-stabilizer",
     "author": "@henryguese555code",
     "version": "3.0",
-    "installs": "359",
-    "downloadCount": 359,
+    "installs": "542",
+    "downloadCount": 542,
     "size": "2.82 KB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796056191053-1000169870.webp",
     "url": "https://www.magiskmodule.com/nino-frame-stabilizer",
-    "updatedAt": "2026-12-08T14:32:19.824Z"
+    "updatedAt": "2026-12-09T07:56:02.942Z"
   },
   {
     "id": "cmx25etq5000xobgh59elgj8e",
@@ -6037,15 +6053,15 @@
     "slug": "net-master",
     "author": "@moolockax",
     "version": "3.0",
-    "installs": "192",
-    "downloadCount": 192,
+    "installs": "206",
+    "downloadCount": 206,
     "size": "0.37 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "Net Master is a non-root Sunprot plugin built with multiple tweaks and functions that grant users full control over chosen kernel activity. Running via Wireless ADB, it operates directly without requiring root permissions. Technical Details",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795975449340-images__22_.webp",
     "url": "https://www.magiskmodule.com/net-master",
-    "updatedAt": "2026-12-08T14:31:50.266Z"
+    "updatedAt": "2026-12-09T04:07:29.257Z"
   },
   {
     "id": "cmwxlncl7002p6wm5gojkcka2",
@@ -6053,15 +6069,15 @@
     "slug": "atomic-booster-sunprot",
     "author": "@moolockax",
     "version": "1.0",
-    "installs": "626",
-    "downloadCount": 626,
+    "installs": "634",
+    "downloadCount": 634,
     "size": "381.26 KB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795700390009-background.webp",
     "url": "https://www.magiskmodule.com/atomic-booster-sunprot",
-    "updatedAt": "2026-12-08T13:28:02.018Z"
+    "updatedAt": "2026-12-09T04:07:35.983Z"
   },
   {
     "id": "cmwbxfsi8002emib21brb4ok4",
@@ -6070,14 +6086,14 @@
     "author": "@kethxandergddev",
     "version": "4.9.7",
     "installs": "2.5k",
-    "downloadCount": 2467,
+    "downloadCount": 2480,
     "size": "2.04 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "Soren Engine v4.9.7+NEXT UNIVERSAL CORE GAME Engine with a dedicated core for Geometry Dash. Built for Shizuku Next & AXMANAGER 3.0.0+ (Wireless Debugging, Non-Root, Android 13+). Soren Engine does not change your panel hardware, your 60Hz ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1794389936904-premium_soren_engine.webp",
     "url": "https://www.magiskmodule.com/soren-engine",
-    "updatedAt": "2026-12-08T14:24:57.786Z"
+    "updatedAt": "2026-12-09T07:47:48.070Z"
   },
   {
     "id": "cmv6xr8l00010ko9l85e6z7le",
@@ -6086,14 +6102,14 @@
     "author": "@madhavkumar08",
     "version": "2.0",
     "installs": "2.2k",
-    "downloadCount": 2219,
+    "downloadCount": 2230,
     "size": "0.07 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "𝗖𝗵𝗮𝗻𝗴𝗲𝗹𝗼𝗴𝘀: - Performance Mode Toggle - FPS Limiter - Internet Optimization Suite - Touch Response Enhancer - HW Acceleration Control - GPU Rendering Force - Animation Scale Manager - Thermal Throttling Toggle - Background Process Limiter -",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791911357747-images_1.webp",
     "url": "https://www.magiskmodule.com/madhv",
-    "updatedAt": "2026-12-08T13:41:47.699Z"
+    "updatedAt": "2026-12-09T05:49:05.425Z"
   },
   {
     "id": "cmsxkk4ry000kyb791i11qfh4",
@@ -6102,14 +6118,14 @@
     "author": "@Shakil_WebDev",
     "version": "2.3.2",
     "installs": "2.3k",
-    "downloadCount": 2254,
+    "downloadCount": 2263,
     "size": "3.25 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "Cache Cleaner is an open-source Android application designed to automate the process of clearing app cache. Since Android 6 restricted the ability to wipe all cache at once, this utility uses accessibility services to individually clear tem",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/cache-cleaner.webp",
     "url": "https://www.magiskmodule.com/cache-cleaner",
-    "updatedAt": "2026-12-08T11:11:54.227Z"
+    "updatedAt": "2026-12-09T01:38:36.555Z"
   },
   {
     "id": "cmtupj27k0004tbcsycn8a9o6",
@@ -6118,14 +6134,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "10.9k",
-    "downloadCount": 10910,
+    "downloadCount": 10921,
     "size": "0.08 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "KinetiX – SunProt And Ax Manager Official SunProt optimization module built for maximum stability and peak performance, delivering lightning-fast touch response, smooth GPU rendering, and enhanced gaming speed tailored for low-end, mid-rang",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788995162863-1000536714.webp",
     "url": "https://www.magiskmodule.com/kinetix",
-    "updatedAt": "2026-12-08T12:54:46.633Z"
+    "updatedAt": "2026-12-09T07:57:11.865Z"
   },
   {
     "id": "cmtupxn3f0006tbcsk9ojbm85",
@@ -6134,14 +6150,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "2.3k",
-    "downloadCount": 2266,
+    "downloadCount": 2274,
     "size": "0.02 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "System Apex – SunProt Edition Brach System Apex delivers pro performance, ultra-fast tactile response, and deep hardware optimization engineered exclusively for SunProt . Precise tuning for unrivaled system control. Quick Links & Community ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788995843114-1000536710.webp",
     "url": "https://www.magiskmodule.com/brach-system-apex",
-    "updatedAt": "2026-12-08T13:37:51.090Z"
+    "updatedAt": "2026-12-09T04:49:45.951Z"
   },
   {
     "id": "cmtpnlahy000168dcw6fk0guc",
@@ -6150,14 +6166,14 @@
     "author": "@asukaaagaming",
     "version": "1.0.0",
     "installs": "3.2k",
-    "downloadCount": 3175,
+    "downloadCount": 3201,
     "size": "0.05 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "Main Features NOTE: This plugin is ONLY available on the TurboFPS Pro App and is NOT compatible with AX Manager. Display & Rendering 120Hz High Refresh Rate Optimization Fixed Refresh Rate & Refresh Switching Control Adaptive Refresh Rate D",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788689576805-164312.webp",
     "url": "https://www.magiskmodule.com/adaptive-rf-x-fps",
-    "updatedAt": "2026-12-08T12:54:40.034Z"
+    "updatedAt": "2026-12-09T06:40:19.317Z"
   },
   {
     "id": "cmsxddayk0001yb799nvjuene",
@@ -6166,30 +6182,14 @@
     "author": "@VOID_ADB",
     "version": "1.0.0",
     "installs": "4.9k",
-    "downloadCount": 4916,
+    "downloadCount": 4941,
     "size": "17.13 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "GameLauncherX has received a major update focused on compatibility, lightweight performance, security, and real functionality. The project's priority has shifted: instead of adding more and more options, we are now keeping only the features",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1786979355004-16537.webp",
     "url": "https://www.magiskmodule.com/game-launcher-x",
-    "updatedAt": "2026-12-08T14:35:25.391Z"
-  },
-  {
-    "id": "cms5itxdu005613948a0vthmp",
-    "name": "Sunne",
-    "slug": "sunne",
-    "author": "@EnriqueBrach",
-    "version": "1.0.1",
-    "installs": "28.7k",
-    "downloadCount": 28699,
-    "size": "0.31 MB",
-    "category": "Non Root Modules",
-    "categorySlug": "non-root-modules",
-    "summary": "Official SunProt optimization module built for maximum stability and peak performance, delivering lightning-fast touch response, smooth GPU rendering, and enhanced gaming speed tailored for low-end, mid-range, and high-end devices. !IMPORTA",
-    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785295475727-background.webp",
-    "url": "https://www.magiskmodule.com/sunne",
-    "updatedAt": "2026-12-08T14:04:32.673Z"
+    "updatedAt": "2026-12-09T07:16:39.327Z"
   },
   {
     "id": "cmskwtrx0002jnmp28lf3e4oy",
@@ -6214,14 +6214,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "7.6k",
-    "downloadCount": 7558,
+    "downloadCount": 7560,
     "size": "0.25 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785970510660-.webp",
     "url": "https://www.magiskmodule.com/syskeep",
-    "updatedAt": "2026-12-08T05:11:33.633Z"
+    "updatedAt": "2026-12-08T16:50:59.814Z"
   },
   {
     "id": "cms7xqvb0000gtyy7gr844muq",
@@ -6230,14 +6230,14 @@
     "author": "@TheXnOp1",
     "version": "3.0",
     "installs": "1.7k",
-    "downloadCount": 1680,
+    "downloadCount": 1682,
     "size": "4.05 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785441459678-Turbo_Boost_Enhancer.webp",
     "url": "https://www.magiskmodule.com/turbo-boost-enhancer",
-    "updatedAt": "2026-12-08T10:44:20.999Z"
+    "updatedAt": "2026-12-08T17:41:13.028Z"
   },
   {
     "id": "cmr7pa85o017t144p6uhdr3nd",
@@ -6246,14 +6246,14 @@
     "author": "@TheXnOp1",
     "version": "6.0",
     "installs": "3.6k",
-    "downloadCount": 3630,
+    "downloadCount": 3632,
     "size": "4.48MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/CPU-GPU-Tweak.webp",
     "url": "https://www.magiskmodule.com/cpu-gpu-tweak",
-    "updatedAt": "2026-12-08T13:35:33.305Z"
+    "updatedAt": "2026-12-08T17:40:27.115Z"
   },
   {
     "id": "cmr7pa85k017n144pqo78p8fh",
@@ -6294,14 +6294,14 @@
     "author": "@Paradoz",
     "version": "1.0.1",
     "installs": "1.8k",
-    "downloadCount": 1808,
+    "downloadCount": 1810,
     "size": "0.02 MB",
     "category": "Non Root Modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gpu-booster.webp",
     "url": "https://www.magiskmodule.com/gpu-booster",
-    "updatedAt": "2026-12-08T13:35:55.106Z"
+    "updatedAt": "2026-12-08T18:54:52.085Z"
   },
   {
     "id": "cmq09ld110043gdv27b95w3vc",
@@ -6318,5 +6318,21 @@
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/fps-booster.webp",
     "url": "https://www.magiskmodule.com/fps-booster",
     "updatedAt": "2026-12-08T14:23:55.475Z"
+  },
+  {
+    "id": "cms5itxdu005613948a0vthmp",
+    "name": "Sunne",
+    "slug": "sunne",
+    "author": "@EnriqueBrach",
+    "version": "1.0.1",
+    "installs": "28.7k",
+    "downloadCount": 28699,
+    "size": "0.31 MB",
+    "category": "Non Root Modules",
+    "categorySlug": "non-root-modules",
+    "summary": "Official SunProt optimization module built for maximum stability and peak performance, delivering lightning-fast touch response, smooth GPU rendering, and enhanced gaming speed tailored for low-end, mid-range, and high-end devices. !IMPORTA",
+    "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785295475727-background.webp",
+    "url": "https://www.magiskmodule.com/sunne",
+    "updatedAt": "2026-12-08T14:04:32.673Z"
   }
 ]
