@@ -5,15 +5,15 @@
     "slug": "bloat-hunter",
     "author": "@moolockax",
     "version": "1.0",
-    "installs": "56",
-    "downloadCount": 56,
-    "size": "1.10 MB",
-    "category": "Non Root Modules",
+    "installs": "64",
+    "downloadCount": 64,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Bloat Hunter is a device-aware non-root Android debloater for SunProt and AxManager. Styled like a game, it scans, analyzes, disables, and removes bloatware via Shizuku and Wireless ADB with full restore and history, requiring no root acces",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796435643992-image_511f7a9d-1.webp",
     "url": "https://www.magiskmodule.com/bloat-hunter",
-    "updatedAt": "2026-12-10T17:49:19.569Z"
+    "updatedAt": ""
   },
   {
     "id": "cmxbhsjq00033za8wn6us4stb",
@@ -21,15 +21,15 @@
     "slug": "light-vortex-core",
     "author": "@lightkrusher",
     "version": "1.0",
-    "installs": "423",
-    "downloadCount": 423,
-    "size": "0.80 MB",
-    "category": "Non Root Modules",
+    "installs": "446",
+    "downloadCount": 446,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "LIGHT VORTEX CORE is a non-root Android gaming and system optimization plugin built to stabilize frame pacing, improve touch responsiveness, and manage background memory efficiently. Operating without modifying system partitions, it provide",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796540440534-download.webp",
     "url": "https://www.magiskmodule.com/light-vortex-core",
-    "updatedAt": "2026-12-10T17:48:47.189Z"
+    "updatedAt": ""
   },
   {
     "id": "cmx3hhefi000pbabkm5zakj49",
@@ -37,15 +37,15 @@
     "slug": "nino-frame-stabilizer",
     "author": "@henryguese555code",
     "version": "3.0",
-    "installs": "622",
-    "downloadCount": 622,
-    "size": "2.82 KB",
-    "category": "Non Root Modules",
+    "installs": "644",
+    "downloadCount": 644,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1796056191053-1000169870.webp",
     "url": "https://www.magiskmodule.com/nino-frame-stabilizer",
-    "updatedAt": "2026-12-10T17:49:21.702Z"
+    "updatedAt": ""
   },
   {
     "id": "cmx25etq5000xobgh59elgj8e",
@@ -53,15 +53,15 @@
     "slug": "net-master",
     "author": "@moolockax",
     "version": "3.0",
-    "installs": "259",
-    "downloadCount": 259,
-    "size": "0.37 MB",
-    "category": "Non Root Modules",
+    "installs": "271",
+    "downloadCount": 271,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Net Master is a non-root Sunprot plugin built with multiple tweaks and functions that grant users full control over chosen kernel activity. Running via Wireless ADB, it operates directly without requiring root permissions. Technical Details",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795975449340-images__22_.webp",
     "url": "https://www.magiskmodule.com/net-master",
-    "updatedAt": "2026-12-10T17:34:20.320Z"
+    "updatedAt": ""
   },
   {
     "id": "cmwxlncl7002p6wm5gojkcka2",
@@ -69,15 +69,15 @@
     "slug": "atomic-booster-sunprot",
     "author": "@moolockax",
     "version": "1.0",
-    "installs": "653",
-    "downloadCount": 653,
-    "size": "381.26 KB",
-    "category": "Non Root Modules",
+    "installs": "655",
+    "downloadCount": 655,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1795700390009-background.webp",
     "url": "https://www.magiskmodule.com/atomic-booster-sunprot",
-    "updatedAt": "2026-12-10T14:05:16.188Z"
+    "updatedAt": ""
   },
   {
     "id": "cmwbxfsi8002emib21brb4ok4",
@@ -85,15 +85,15 @@
     "slug": "soren-engine",
     "author": "@kethxandergddev",
     "version": "4.9.7",
-    "installs": "2.5k",
-    "downloadCount": 2550,
-    "size": "2.04 MB",
-    "category": "Non Root Modules",
+    "installs": "2.6k",
+    "downloadCount": 2561,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Soren Engine v4.9.7+NEXT UNIVERSAL CORE GAME Engine with a dedicated core for Geometry Dash. Built for Shizuku Next & AXMANAGER 3.0.0+ (Wireless Debugging, Non-Root, Android 13+). Soren Engine does not change your panel hardware, your 60Hz ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1794389936904-premium_soren_engine.webp",
     "url": "https://www.magiskmodule.com/soren-engine",
-    "updatedAt": "2026-12-10T17:52:25.770Z"
+    "updatedAt": ""
   },
   {
     "id": "cmv6xr8l00010ko9l85e6z7le",
@@ -102,14 +102,14 @@
     "author": "@madhavkumar08",
     "version": "2.0",
     "installs": "2.3k",
-    "downloadCount": 2252,
-    "size": "0.07 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 2256,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "𝗖𝗵𝗮𝗻𝗴𝗲𝗹𝗼𝗴𝘀: - Performance Mode Toggle - FPS Limiter - Internet Optimization Suite - Touch Response Enhancer - HW Acceleration Control - GPU Rendering Force - Animation Scale Manager - Thermal Throttling Toggle - Background Process Limiter -",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1791911357747-images_1.webp",
     "url": "https://www.magiskmodule.com/madhv",
-    "updatedAt": "2026-12-10T17:31:38.220Z"
+    "updatedAt": ""
   },
   {
     "id": "cmsxkk4ry000kyb791i11qfh4",
@@ -118,14 +118,14 @@
     "author": "@Shakil_WebDev",
     "version": "2.3.2",
     "installs": "2.3k",
-    "downloadCount": 2290,
-    "size": "3.25 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 2292,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Cache Cleaner is an open-source Android application designed to automate the process of clearing app cache. Since Android 6 restricted the ability to wipe all cache at once, this utility uses accessibility services to individually clear tem",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/cache-cleaner.webp",
     "url": "https://www.magiskmodule.com/cache-cleaner",
-    "updatedAt": "2026-12-10T17:36:11.032Z"
+    "updatedAt": ""
   },
   {
     "id": "cmtupj27k0004tbcsycn8a9o6",
@@ -134,14 +134,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "11.0k",
-    "downloadCount": 10958,
-    "size": "0.08 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 10964,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "KinetiX – SunProt And Ax Manager Official SunProt optimization module built for maximum stability and peak performance, delivering lightning-fast touch response, smooth GPU rendering, and enhanced gaming speed tailored for low-end, mid-rang",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788995162863-1000536714.webp",
     "url": "https://www.magiskmodule.com/kinetix",
-    "updatedAt": "2026-12-10T17:46:34.907Z"
+    "updatedAt": ""
   },
   {
     "id": "cmtupxn3f0006tbcsk9ojbm85",
@@ -150,14 +150,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "2.3k",
-    "downloadCount": 2288,
-    "size": "0.02 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 2294,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "System Apex – SunProt Edition Brach System Apex delivers pro performance, ultra-fast tactile response, and deep hardware optimization engineered exclusively for SunProt . Precise tuning for unrivaled system control. Quick Links & Community ",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788995843114-1000536710.webp",
     "url": "https://www.magiskmodule.com/brach-system-apex",
-    "updatedAt": "2026-12-10T17:04:56.850Z"
+    "updatedAt": ""
   },
   {
     "id": "cmtpnlahy000168dcw6fk0guc",
@@ -165,15 +165,15 @@
     "slug": "adaptive-rf-x-fps",
     "author": "@asukaaagaming",
     "version": "1.0.0",
-    "installs": "3.2k",
-    "downloadCount": 3238,
-    "size": "0.05 MB",
-    "category": "Non Root Modules",
+    "installs": "3.3k",
+    "downloadCount": 3254,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Main Features NOTE: This plugin is ONLY available on the TurboFPS Pro App and is NOT compatible with AX Manager. Display & Rendering 120Hz High Refresh Rate Optimization Fixed Refresh Rate & Refresh Switching Control Adaptive Refresh Rate D",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1788689576805-164312.webp",
     "url": "https://www.magiskmodule.com/adaptive-rf-x-fps",
-    "updatedAt": "2026-12-10T17:35:09.182Z"
+    "updatedAt": ""
   },
   {
     "id": "cms5itxdu005613948a0vthmp",
@@ -182,14 +182,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.1",
     "installs": "28.8k",
-    "downloadCount": 28789,
-    "size": "0.31 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 28807,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Official SunProt optimization module built for maximum stability and peak performance, delivering lightning-fast touch response, smooth GPU rendering, and enhanced gaming speed tailored for low-end, mid-range, and high-end devices. !IMPORTA",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785295475727-background.webp",
     "url": "https://www.magiskmodule.com/sunne",
-    "updatedAt": "2026-12-10T17:03:11.591Z"
+    "updatedAt": ""
   },
   {
     "id": "cmskwtrx0002jnmp28lf3e4oy",
@@ -197,15 +197,15 @@
     "slug": "tearz-sys",
     "author": "@ARTEMIS",
     "version": "1.0.0",
-    "installs": "933",
-    "downloadCount": 933,
-    "size": "0.04 MB",
-    "category": "Non Root Modules",
+    "installs": "934",
+    "downloadCount": 934,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "Tearz Sys By ARTEMIS Team | Module Created By Spousegthy ! YouTube Channel (https://img.shields.io/badge/YouTube-Watch%20Now-FF0000?style=for-the-badge&logo=youtube&logoColor=white) (https://youtube.com/@kultshnr?si=EX7JU8-oo_cfgNTb) ! ARTE",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1786225975928-1000523859.webp",
     "url": "https://www.magiskmodule.com/tearz-sys",
-    "updatedAt": "2026-12-10T17:47:38.134Z"
+    "updatedAt": ""
   },
   {
     "id": "cmsgoq9no001gihjxuvsvjdql",
@@ -214,14 +214,14 @@
     "author": "@EnriqueBrach",
     "version": "1.0.0",
     "installs": "7.6k",
-    "downloadCount": 7571,
-    "size": "0.25 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 7572,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785970510660-.webp",
     "url": "https://www.magiskmodule.com/syskeep",
-    "updatedAt": "2026-12-10T18:26:12.702Z"
+    "updatedAt": ""
   },
   {
     "id": "cms7xqvb0000gtyy7gr844muq",
@@ -230,14 +230,14 @@
     "author": "@TheXnOp1",
     "version": "3.0",
     "installs": "1.7k",
-    "downloadCount": 1705,
-    "size": "4.05 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 1708,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/1785441459678-Turbo_Boost_Enhancer.webp",
     "url": "https://www.magiskmodule.com/turbo-boost-enhancer",
-    "updatedAt": "2026-12-10T18:33:18.641Z"
+    "updatedAt": ""
   },
   {
     "id": "cmr7pa85o017t144p6uhdr3nd",
@@ -246,14 +246,14 @@
     "author": "@TheXnOp1",
     "version": "6.0",
     "installs": "3.7k",
-    "downloadCount": 3681,
-    "size": "4.48MB",
-    "category": "Non Root Modules",
+    "downloadCount": 3689,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/CPU-GPU-Tweak.webp",
     "url": "https://www.magiskmodule.com/cpu-gpu-tweak",
-    "updatedAt": "2026-12-10T17:32:41.341Z"
+    "updatedAt": ""
   },
   {
     "id": "cmr7pa85k017n144pqo78p8fh",
@@ -262,14 +262,14 @@
     "author": "@TheXnOp1",
     "version": "1.0",
     "installs": "1.1k",
-    "downloadCount": 1059,
-    "size": "233KB",
-    "category": "Non Root Modules",
+    "downloadCount": 1062,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/appops-optimizer.webp",
     "url": "https://www.magiskmodule.com/gms-appops-optimizer",
-    "updatedAt": "2026-12-10T17:36:41.891Z"
+    "updatedAt": ""
   },
   {
     "id": "cmr7pa7z20109144poe2lgm22",
@@ -278,14 +278,14 @@
     "author": "@ZexpoYT",
     "version": "v5.2",
     "installs": "1.2k",
-    "downloadCount": 1158,
-    "size": "40KB",
-    "category": "Non Root Modules",
+    "downloadCount": 1161,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "NetCore Pro is a network-tuning module installed through RenderCore Manager, with no Shizuku or root requirement. It targets gaming connectivity through lag-spike reduction, DNS refresh, Google DNS, gaming-priority data handling, ping tunin",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/NetCore-Pro.webp",
     "url": "https://www.magiskmodule.com/netcore-pro",
-    "updatedAt": "2026-12-10T16:31:20.232Z"
+    "updatedAt": ""
   },
   {
     "id": "cmqm1ktau007dth8ky1s4pvqe",
@@ -294,14 +294,14 @@
     "author": "@Paradoz",
     "version": "1.0.1",
     "installs": "1.8k",
-    "downloadCount": 1839,
-    "size": "0.02 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 1844,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/gpu-booster.webp",
     "url": "https://www.magiskmodule.com/gpu-booster",
-    "updatedAt": "2026-12-10T18:32:44.146Z"
+    "updatedAt": ""
   },
   {
     "id": "cmq09ld110043gdv27b95w3vc",
@@ -310,14 +310,14 @@
     "author": "@NasirUddin",
     "version": "1.0.0",
     "installs": "2.4k",
-    "downloadCount": 2380,
-    "size": "1.40 MB",
-    "category": "Non Root Modules",
+    "downloadCount": 2391,
+    "size": "",
+    "category": "non-root-modules",
     "categorySlug": "non-root-modules",
     "summary": "",
     "thumbnail": "https://www.magiskmodule.com/uploads/thumbnails/fps-booster.webp",
     "url": "https://www.magiskmodule.com/fps-booster",
-    "updatedAt": "2026-12-10T17:37:30.782Z"
+    "updatedAt": ""
   },
   {
     "id": "cmsxddayk0001yb799nvjuene",
