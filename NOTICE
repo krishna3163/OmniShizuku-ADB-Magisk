@@ -1,0 +1,12 @@
+OmniShizuku-ADB-Magisk — License & Third-Party Notice
+
+1. Repository Scripts & Index
+   The scanner scripts and JSON index structure are provided under the MIT
+   License (see LICENSE).
+
+2. Third-Party Modules
+   Each module listed in `modules.json`, `root-modules.json`, and
+   `non-root-modules.json` links to its upstream page on
+   https://www.magiskmodule.com and remains the work, copyright, and license
+   of its respective author. No third-party binary module ZIPs are relicensed
+   by this index.
