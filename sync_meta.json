@@ -1,17 +1,17 @@
 {
   "categories": {
     "root-modules": {
-      "total": 383,
-      "new_found": 3,
+      "total": 385,
+      "new_found": 2,
       "rate_limited": false
     },
     "non-root-modules": {
       "total": 22,
-      "new_found": 1,
+      "new_found": 0,
       "rate_limited": false
     }
   },
-  "total_combined": 405,
+  "total_combined": 407,
   "rate_limited": false,
-  "last_scan_utc": "2026-12-14T19:57:48.662193+00:00"
+  "last_scan_utc": "2026-12-15T23:45:18.515992+00:00"
 }
